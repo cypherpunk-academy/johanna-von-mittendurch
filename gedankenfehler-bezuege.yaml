@@ -1,0 +1,105 @@
+# Bezüge aus fünf Grundwerken Rudolf Steiners zu den Gedankenfehlern (Nummern wie in gedankenfehler.yaml).
+# Fünf Spalten = fünf Bücher. Jeder Bezug ist ein Satz in eigenen Worten, kein Zitat, mit Seite in der Gesamtausgabe.
+# Kopie der Arbeitstabelle.
+# spannung: true = die Stelle widerspricht unserem Gedanken oder schränkt ihn ein.
+spalten:
+  philosophie_der_freiheit: Die Philosophie der Freiheit (GA 4)
+  theosophie: Theosophie (GA 9)
+  wie_erlangt_man: Wie erlangt man Erkenntnisse der höheren Welten? (GA 10)
+  geheimwissenschaft: Die Geheimwissenschaft im Umriss (GA 13)
+  mysteriendramen: Vier Mysteriendramen (GA 14)
+
+bezuege:
+  - nummer: 1
+    gedankenfehler: Kinder müssen erzogen werden.
+    philosophie_der_freiheit:
+      - satz: 'Natur und Gesellschaft bringen den Menschen nur bis zu einem bestimmten Punkt, ein freies Wesen kann er nur selbst aus sich machen.'
+        beleg: GA 4, S. 170
+      - satz: 'Wer noch unreif ist, muss nach Steiner erst durch Erziehung dahin kommen, dass sich seine sittliche Natur gegen die Leidenschaften durchsetzt.'
+        beleg: GA 4, S. 234
+        spannung: true
+    theosophie:
+      - satz: 'Zwei Menschen entwickeln sich bei gleicher Umgebung und gleicher Erziehung ganz verschieden, weil jeder seine eigenen Anlagen mitbringt.'
+        beleg: GA 9, S. 69
+      - satz: 'Geistig ist jeder Mensch eine Gattung für sich und lässt sich deshalb nur aus seiner eigenen Lebensgeschichte verstehen.'
+        beleg: GA 9, S. 71
+      - satz: 'Erziehung setzt das Werk der Natur fort, und wer jede weitere Ausbildung des Menschen unnatürlich nennt, müsste auch sie bekämpfen.'
+        beleg: GA 9, S. 93
+    wie_erlangt_man:
+      - satz: 'Auch der Weiseste kann unermesslich viel von Kindern lernen, wenn er ihnen zuhört, ohne sich überlegen zu fühlen.'
+        beleg: GA 10, S. 51
+      - satz: 'Was in einem Menschen wohnt, soll uns heilig und unantastbar sein, selbst in unseren Gedanken und Gefühlen.'
+        beleg: GA 10, S. 70
+      - satz: 'Wer durch Erziehung gelernt hat zu verehren, hat Glück gehabt, denn es hilft ihm später beim Erkennen.'
+        beleg: GA 10, S. 21
+        spannung: true
+    geheimwissenschaft:
+      - satz: 'Mit jedem Kind kommt etwas völlig Neues in die Welt, das nicht von den Eltern stammen kann.'
+        beleg: GA 13, S. 125
+      - satz: 'Erziehung ist bedeutungslos, wenn ihr aus dem Inneren des Menschen keine eigenen Kräfte entgegenkommen.'
+        beleg: GA 13, S. 133
+    mysteriendramen:
+      - satz: 'Maria erkennt an ihrem Pflegekind, dass die Regeln, nach denen sie es führen durfte, aus der Seele des Kindes selbst stammten.'
+        beleg: GA 14, S. 58 (Die Pforte der Einweihung, 3. Bild)
+
+  - nummer: 2
+    gedankenfehler: Fehler soll man vermeiden.
+    philosophie_der_freiheit:
+      - satz: 'Jede neue Wahrnehmung nötigt uns, unser Bild der Welt zu berichtigen, beim Kind, das nach dem Mond greift, ebenso wie in der Geschichte der Menschheit.'
+        beleg: GA 4, S. 63
+    theosophie:
+      - satz: 'Wer nach dem Wahren strebt, trägt auch im Irrtum eine Kraft in sich, die ihn auf den richtigen Weg führt, und schon der Einwand „Ich kann auch irren“ ist störender Unglaube.'
+        beleg: GA 9, S. 186
+      - satz: 'Im Alltag rückt uns die Wirklichkeit zurecht, sobald wir falsch von ihr denken.'
+        beleg: GA 9, S. 183
+    wie_erlangt_man:
+      - satz: 'Was man unrichtig oder unvollkommen gemacht hat, wird zum Anlass, es später richtig zu machen.'
+        beleg: GA 10, S. 121
+      - satz: 'Man muss lernen, an einem Misserfolg nicht zu verzagen, und es neu versuchen, als wäre nichts gewesen.'
+        beleg: GA 10, S. 73
+      - satz: 'Seine Fehler und Schwächen legt man nur ab, indem man sie richtig erkennt.'
+        beleg: GA 10, S. 92–93
+    geheimwissenschaft:
+      - satz: 'Mit der Möglichkeit zu freiem Handeln bekam der Mensch auch die Möglichkeit zu irren, das eine gibt es nicht ohne das andere.'
+        beleg: GA 13, S. 249
+      - satz: 'Der Schmerz, den ein Mensch einem anderen zugefügt hat, wird in einem späteren Leben zur Kraft, ihn wiedergutzumachen.'
+        beleg: GA 13, S. 119
+    mysteriendramen:
+      - satz: 'Wer sich aus feiger Furcht an allen Quellen des Irrtums vorbeischleicht, verfällt der Täuschung gerade dadurch leicht.'
+        beleg: GA 14, S. 256 (Die Prüfung der Seele, 11. Bild)
+
+  - nummer: 3
+    gedankenfehler: Ich bin zufrieden, wenn ich habe, was ich haben will.
+    philosophie_der_freiheit:
+      - satz: 'Der Mensch verlangt immer mehr, als die Welt ihm gibt, und gerade aus dieser Unzufriedenheit entsteht sein Drang zu erkennen.'
+        beleg: GA 4, S. 27
+      - satz: 'Schon das Streben macht Freude, ganz unabhängig davon, ob das Ziel erreicht wird.'
+        beleg: GA 4, S. 210
+      - satz: 'Bleibt ein Streben unerfüllt, so entsteht daraus auch Unlust.'
+        beleg: GA 4, S. 210
+        spannung: true
+    theosophie:
+      - satz: 'Wer nicht mehr auf jede Lust und jeden Schmerz eigensüchtig antwortet, wird unabhängig von den wechselnden Eindrücken der Außenwelt.'
+        beleg: GA 9, S. 180
+      - satz: 'Lust und Schmerz sind Lehrmeister, und wer an ihnen lernt, wird nicht stumpf, sondern innerlich reicher.'
+        beleg: GA 9, S. 181
+    wie_erlangt_man:
+      - satz: 'Äußere Verhältnisse ändern nur die äußere Lebenslage, dem inneren Menschen schafft allein die innere Ruhe Raum.'
+        beleg: GA 10, S. 35
+      - satz: 'Das gewöhnliche Leben wird zur Schulung, wenn wir Leid, Enttäuschung und Misslingen mit Ruhe und ungebrochener Kraft ertragen lernen.'
+        beleg: GA 10, S. 77
+      - satz: 'Wer aus Liebe handelt, findet seine Befriedigung in der Handlung selbst und nicht erst in ihrem Erfolg.'
+        beleg: GA 10, S. 109
+    geheimwissenschaft:
+      - satz: 'Bloß sinnliche Begierde wird durch Genuss nicht gestillt, sondern kann immer neue Wünsche derselben Art erzeugen.'
+        beleg: GA 13, S. 103
+      - satz: 'Gelassenheit heißt, Lust und Leid voll mitzuerleben, ohne sich darin zu verlieren.'
+        beleg: GA 13, S. 333
+      - satz: 'Für die innere Schulung zählt nicht der Gleichmut, den das Leben mitgegeben hat, sondern nur, was man sich selbst erarbeitet.'
+        beleg: GA 13, S. 334
+        spannung: true
+    mysteriendramen:
+      - satz: 'Solange wir wünschen, dass das Geschehene anders wäre, fehlt uns die Kraft, unseren Weg weiterzugehen.'
+        beleg: GA 14, S. 309 (Der Hüter der Schwelle, 2. Bild)
+      - satz: 'Im durchlittenen Leid selbst lag die Macht, die Maria und Johannes weitergeführt hat.'
+        beleg: GA 14, S. 110 (Die Pforte der Einweihung, 7. Bild)

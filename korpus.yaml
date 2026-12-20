@@ -1,0 +1,1917 @@
+korpus:
+  stand: '2026-12-19'
+  beschreibung: 'Liste der Bände und Werke für den Korpus von Johanna von Mittendurch. Lesbare Fassung: korpus.md. Noch ist nichts entschieden, alles steht auf offen.'
+  lesehilfe:
+    rang:
+      primaer: Grundlage. Bei Steiner nur Schriften und Aufsatzbände, bei anderen Autoren ganze Werke.
+      sekundaer: Ergänzung. Alle Vorträge Steiners, weitere Schriften und Werke.
+    stufe:
+      kern: Trägt ein Leitmotiv oder mehrere Gedankenfehler unmittelbar. Zuerst aufnehmen.
+      ausbau: Deckt weitere Gedankenfehler ab oder vertieft ein Leitmotiv.
+      reserve: Einzelne passende Vorträge; nur bei Bedarf oder vortragsweise aufnehmen.
+    art: schrift oder vortrag (nur bei Steiner)
+    im_repo: true, wenn der Band als Ordner unter ragkeep/books liegt
+    nehmen: offen, ja oder nein
+    leitmotiv: true, wenn der Band Johanna, den Michael-Weg, Schillers Ästhetische Briefe oder das «Ändert den Sinn» trägt
+    gedankenfehler: Nummern aus gedankenfehler.yaml
+    beleg:
+      GA-Suche: In der GA-Suche vom 16.11.2026 eine passende Stelle gefunden. Das heißt nicht, dass der ganze Band passt.
+      Verzeichnis: Vortragstitel im Vortragsverzeichnis des Repos passen zum Thema; Inhalt nicht gelesen.
+      Vorwissen: Zuordnung aus Kenntnis des Bandes, nicht nachgeschlagen. Vor der Aufnahme prüfen.
+      Philo-Korpus: Stelle im Philo-Korpus gefunden.
+      Inhaltsverzeichnis: Titel im Inhaltsverzeichnis des Bandes passen zum Thema; Inhalt nicht gelesen.
+      Volltext: Begriffe im Volltext des Bandes ausgezählt, nur einzelne Stellen gelesen.
+  baende:
+  - ga: '4'
+    titel: Die Philosophie der Freiheit
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [17, 29, 33]
+    warum: Grundlage des lebendigen Denkens und der Freiheit.
+    beleg: [Vorwissen]
+  - ga: '9'
+    titel: Theosophie
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31, 34]
+    warum: Wiederverkörperung und Schicksal als Gedankengang.
+    beleg: [Vorwissen]
+  - ga: '10'
+    titel: Wie erlangt man Erkenntnisse der höheren Welten?
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [4, 10, 29]
+    warum: Schulung von Denken, Fühlen und Wollen; Furcht und Gelassenheit.
+    beleg: [Vorwissen]
+  - ga: '13'
+    titel: Die Geheimwissenschaft im Umriss
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31, 34, 35, 36]
+    warum: Grundwerk zu Schlaf und Tod, wiederholten Erdenleben und Hierarchien; fehlt bisher im Repo.
+    beleg: [Vorwissen]
+  - ga: '14'
+    titel: Vier Mysteriendramen
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [2, 26, 32]
+    warum: Irrtum, Liebe und Seelenentwicklung als Drama.
+    beleg: [Volltext, Vorwissen]
+  - ga: '16'
+    titel: Ein Weg zur Selbsterkenntnis des Menschen
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [4, 31]
+    warum: Acht Meditationen; viel zu Tod und Furcht.
+    beleg: [Volltext]
+  - ga: '17'
+    titel: Die Schwelle der geistigen Welt
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [29, 32, 34, 48]
+    warum: Vertrauen ins Denken, Liebefähigkeit, Mitgefühl, wiederholte Erdenleben.
+    beleg: [Inhaltsverzeichnis, Volltext]
+  - ga: '18'
+    titel: Die Rätsel der Philosophie
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29, 33]
+    warum: Geschichte des Denkens; die Denker von Lessing bis Hegel.
+    beleg: [Volltext, Vorwissen]
+  - ga: '20'
+    titel: Vom Menschenrätsel
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29]
+    warum: Je ein Kapitel zu Fichte, Schelling und Hegel; eine vergessene Strömung im Geistesleben.
+    beleg: [Inhaltsverzeichnis, Volltext]
+  - ga: '22'
+    titel: Goethes Geistesart in ihrer Offenbarung durch seinen Faust und durch das Märchen von der Schlange und der Lilie
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Steiners eigene Schrift zum Zusammenhang von Ästhetischen Briefen und Märchen.
+    beleg: [Vorwissen]
+  - ga: '23'
+    titel: Die Kernpunkte der sozialen Frage
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [12, 13, 39, 41]
+    warum: Arbeit, Kapital, Eigentum im sozialen Zusammenhang.
+    beleg: [Vorwissen]
+  - ga: '24'
+    titel: Aufsätze über die Dreigliederung des sozialen Organismus und zur Zeitlage
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [6, 12, 14, 39]
+    warum: Krieg, Macht, Arbeit und Erziehung im sozialen Zusammenhang.
+    beleg: [Volltext]
+  - ga: '26'
+    titel: Anthroposophische Leitsätze
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [9, 45]
+    warum: 'Michael-Briefe: Kosmische Intelligenz wird Menschendenken. Von der Natur zur Unter-Natur (Technik).'
+    beleg: [GA-Suche]
+  - ga: '31'
+    titel: Gesammelte Aufsätze zur Kultur- und Zeitgeschichte
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [6, 21, 22]
+    warum: '«Freiheit und Gesellschaft», Literatur zur Frauenfrage, «Alte und neue Moralbegriffe».'
+    beleg: [Inhaltsverzeichnis]
+  - ga: '34'
+    titel: Lucifer-Gnosis
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1, 33, 39, 41, 42]
+    warum: Die Erziehung des Kindes; soziales Hauptgesetz.
+    beleg: [Vorwissen, Inhaltsverzeichnis, Volltext]
+  - ga: '35'
+    titel: Philosophie und Anthroposophie
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31]
+    warum: Aufsatz zum Zustand zwischen Tod und neuer Geburt.
+    beleg: [Inhaltsverzeichnis]
+  - ga: '36'
+    titel: Der Goetheanumgedanke inmitten der Kulturkrisis der Gegenwart
+    art: schrift
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [1, 29, 45]
+    warum: Zwei Aufsätze zum Michaelstreit; Goethe und Schiller; das Spiel als ernste Offenbarung des Kindes.
+    beleg: [Inhaltsverzeichnis, Volltext]
+  - ga: '1'
+    titel: Einleitungen zu Goethes Naturwissenschaftlichen Schriften
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Goethes Art zu denken.
+    beleg: [Vorwissen]
+  - ga: '2'
+    titel: Grundlinien einer Erkenntnistheorie der Goetheschen Weltanschauung
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29]
+    warum: Was Denken ist.
+    beleg: [Volltext]
+  - ga: '3'
+    titel: Wahrheit und Wissenschaft
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29]
+    warum: Vorspiel zur Philosophie der Freiheit.
+    beleg: [Volltext]
+  - ga: '5'
+    titel: Friedrich Nietzsche. Ein Kämpfer gegen seine Zeit
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [26]
+    warum: Häufig zu Gut und Böse, Macht und Wahrheit.
+    beleg: [Volltext]
+  - ga: '6'
+    titel: Goethes Weltanschauung
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Goethes Weltsicht im Zusammenhang.
+    beleg: [Vorwissen]
+  - ga: '7'
+    titel: Die Mystik im Aufgange des neuzeitlichen Geisteslebens
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Innere Erfahrung und Wahrheit.
+    beleg: [Vorwissen]
+  - ga: '8'
+    titel: Das Christentum als mystische Tatsache
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31]
+    warum: Häufig zum Tod.
+    beleg: [Volltext]
+  - ga: '15'
+    titel: Die geistige Führung des Menschen und der Menschheit
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [35]
+    warum: 'Engel in der Führung der Menschheit. Aus Vorträgen entstanden, von Steiner für den Druck bearbeitet: Grenzfall, könnte auch primär sein.'
+    beleg: [GA-Suche]
+  - ga: '21'
+    titel: Von Seelenrätseln
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Überwiegend Fachdebatte; die Skizzen zum Menschen als Leib und Seele sind brauchbar.
+    beleg: [Inhaltsverzeichnis]
+  - ga: '25'
+    titel: 'Drei Schritte der Anthroposophie: Philosophie, Kosmologie, Religion'
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31]
+    warum: Schlaf, Tod und Ich-Bewusstsein; von Steiner selbst zusammengefasst.
+    beleg: [Inhaltsverzeichnis]
+  - ga: '28'
+    titel: Mein Lebensgang
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Steiners Autobiographie.
+    beleg: [Vorwissen]
+  - ga: '30'
+    titel: Methodische Grundlagen der Anthroposophie
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: true
+    gedankenfehler: []
+    warum: 'Goethe-Studien: die Ästhetischen Briefe als Goethe-Psychologie.'
+    beleg: [GA-Suche]
+  - ga: '33'
+    titel: Biographien und biographische Skizzen
+    art: schrift
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Einführung zu Schiller.
+    beleg: [Inhaltsverzeichnis]
+  - ga: '126'
+    titel: Okkulte Geschichte
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Johanna als Werkzeug übersinnlicher Mächte; derselbe Inspirator bei Scotus Erigena; Percival-Brief.
+    beleg: [GA-Suche]
+  - ga: '149'
+    titel: Christus und die geistige Welt. Von der Suche nach dem heiligen Gral
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Johanna als durchchristete Sibylle; Parzival und Johannes der Täufer im selben Zyklus.
+    beleg: [GA-Suche]
+  - ga: '157'
+    titel: Menschenschicksale und Völkerschicksale
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: [14, 29]
+    warum: 'Schlüsselband: Der michaelische Geist wirkt bei Johanna am Verstand vorbei, heute durch das Denken. Irrtum des Verstandes.'
+    beleg: [GA-Suche]
+  - ga: '159'
+    titel: Das Geheimnis des Todes. Wesen und Bedeutung Mitteleuropas und die europäischen Volksgeister
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: [14, 31]
+    warum: Johanna als Michaels-Diener, Schiller gegen Voltaire, 6. Januar; Krieg als Karma des Materialismus.
+    beleg: [GA-Suche]
+  - ga: '161'
+    titel: Wege der geistigen Erkenntnis und der Erneuerung künstlerischer Weltanschauung
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Johannas Naturinitiation; der Christus-Impuls muss heute bewusst werden.
+    beleg: [GA-Suche]
+  - ga: '171'
+    titel: Innere Entwicklungsimpulse der Menschheit. Goethe und die Krisis des neunzehnten Jahrhunderts
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: [36]
+    warum: Übergang vom vierten zum fünften Zeitraum; Johanna als halb schauender Impuls.
+    beleg: [GA-Suche]
+  - ga: '180'
+    titel: Mysterienwahrheiten und Weihnachtsimpulse. Alte Mythen und ihre Bedeutung
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Johanna als Botin des Volkes.
+    beleg: [Volltext]
+  - ga: '185'
+    titel: Geschichtliche Symptomatologie
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Johanna 1429 als Wendepunkt der Bewusstseinsseelenzeit.
+    beleg: [Philo-Korpus]
+  - ga: '174b'
+    titel: Die geistigen Hintergründe des Ersten Weltkrieges
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Johanna und Michael
+    leitmotiv: true
+    gedankenfehler: [14]
+    warum: Johanna und der 6. Januar; Krieg.
+    beleg: [GA-Suche]
+  - ga: '152'
+    titel: Vorstufen zum Mysterium von Golgatha
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Michael-Impuls und Mysterium von Golgatha.
+    beleg: [Verzeichnis, Volltext]
+  - ga: '177'
+    titel: Die spirituellen Hintergründe der äußeren Welt. Der Sturz der Geister der Finsternis
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [1, 14, 42]
+    warum: Michaels Sieg 1879 und die ahrimanische Denkweise seither; Mensch und Tier; Erziehung.
+    beleg: [GA-Suche]
+  - ga: '194'
+    titel: Die Sendung Michaels
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [29]
+    warum: Der Michael-Impuls in der Kultur der Gegenwart; Grundband zum Michael-Weg.
+    beleg: [Verzeichnis, GA-Suche, Volltext]
+  - ga: '229'
+    titel: Das Miterleben des Jahreslaufes in vier kosmischen Imaginationen
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [4]
+    warum: Michael-Imagination; Mut gegen Furcht.
+    beleg: [Verzeichnis, Volltext, GA-Suche]
+  - ga: '237'
+    titel: Esoterische Betrachtungen karmischer Zusammenhänge, Band III
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [34]
+    warum: Kosmische Intelligenz und Michael-Strömung; Kampf Ahrimans gegen Michael.
+    beleg: [GA-Suche]
+  - ga: '240'
+    titel: Esoterische Betrachtungen karmischer Zusammenhänge, Band VI
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [34]
+    warum: Michael will die Intelligenz in den Herzen der Menschen verwalten; Schule von Chartres.
+    beleg: [GA-Suche]
+  - ga: '174a'
+    titel: Mitteleuropa zwischen Ost und West
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [14]
+    warum: Der Sieg Michaels 1879; Hintergründe der Kriegszeit.
+    beleg: [GA-Suche, Volltext]
+  - ga: '195'
+    titel: Weltsilvester und Neujahrsgedanken
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Der Michaelweg.
+    beleg: [Verzeichnis, Volltext]
+  - ga: '217a'
+    titel: Die Erkenntnis-Aufgabe der Jugend
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Steiner spricht zur Jugend von der Michael-Bewegung; ergänzt GA 217.
+    beleg: [Volltext]
+  - ga: '219'
+    titel: Das Verhältnis der Sternenwelt zum Menschen und des Menschen zur Sternenwelt
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [36]
+    warum: Michaels Wirken im gegenwärtigen Zeitalter; Raum und Zeit.
+    beleg: [GA-Suche, Volltext]
+  - ga: '223'
+    titel: Der Jahreskreislauf als Atmungsvorgang der Erde und die vier großen Festeszeiten. Die Anthroposophie und das menschliche Gemüt
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: 'Michael-Fest und Gemüt: Denken, das das Herz erreicht.'
+    beleg: [Verzeichnis]
+  - ga: '233a'
+    titel: Mysterienstätten des Mittelalters
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Die Michaelepoche; Michael wirkt durch die freie Tat des Menschen.
+    beleg: [GA-Suche, Volltext]
+  - ga: '238'
+    titel: Esoterische Betrachtungen karmischer Zusammenhänge, Band IV
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [34]
+    warum: Michael-Schule; letzte Ansprache zu Elias, Johannes dem Täufer, Raffael, Novalis.
+    beleg: [Vorwissen]
+  - ga: '158'
+    titel: Der Zusammenhang des Menschen mit der elementarischen Welt
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Michael als Vorbereiter.
+    beleg: [Verzeichnis, Volltext]
+  - ga: '198'
+    titel: Heilfaktoren für den sozialen Organismus
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Entwicklung der menschlichen Intelligenz; Sieg Michaels.
+    beleg: [GA-Suche]
+  - ga: '218'
+    titel: Geistige Zusammenhänge in der Gestaltung des menschlichen Organismus
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: [31]
+    warum: Leben nach dem Tod; das Wirken Michaels.
+    beleg: [Verzeichnis, Volltext]
+  - ga: '226'
+    titel: Menschenwesen, Menschenschicksal und Welt-Entwickelung
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Michael und der Jahreslauf.
+    beleg: [GA-Suche, Volltext]
+  - ga: '243'
+    titel: Das Initiaten-Bewusstsein
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Michael-Weg
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Das Michael-Zeitalter und seine Vorgänger.
+    beleg: [GA-Suche, Volltext]
+  - ga: '57'
+    titel: Wo und wie findet man den Geist?
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: true
+    gedankenfehler: [29]
+    warum: Goethes geheime Offenbarung (Briefe und Märchen); Die praktische Ausbildung des Denkens.
+    beleg: [GA-Suche]
+  - ga: '172'
+    titel: Das Karma des Berufes des Menschen in Anknüpfung an Goethes Leben
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: true
+    gedankenfehler: [39]
+    warum: Schillers Freiheitsfrage in den Ästhetischen Briefen; Beruf und Arbeit.
+    beleg: [GA-Suche]
+  - ga: '188'
+    titel: Der Goetheanismus, ein Umwandlungsimpuls und Auferstehungsgedanke
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: true
+    gedankenfehler: []
+    warum: 'Vortrag vom 24.1.1919: Schillers Ästhetische Briefe und Goethes Märchen als politische Tat.'
+    beleg: [GA-Suche]
+  - ga: '51'
+    titel: Über Philosophie, Geschichte und Literatur
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Schiller-Vorträge von 1905.
+    beleg: [Verzeichnis]
+  - ga: '199'
+    titel: Geisteswissenschaft als Erkenntnis der Grundimpulse sozialer Gestaltung
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Die Ästhetischen Briefe stehen über den Dramen.
+    beleg: [Philo-Korpus]
+  - ga: '214'
+    titel: Das Geheimnis der Trinität
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Schiller und Klassik
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Scotus Erigena, Goethe und Schiller; die Briefe als Schillers Größtes.
+    beleg: [GA-Suche]
+  - ga: '143'
+    titel: Erfahrungen des Übersinnlichen. Die drei Wege der Seele zu Christus
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sinnesänderung
+    leitmotiv: true
+    gedankenfehler: [22, 32]
+    warum: 'Täufer: «Ändert eure Seelenverfassung»; Nervosität und Ichheit; Liebe und ihre Bedeutung in der Welt.'
+    beleg: [GA-Suche, Vorwissen]
+  - ga: '175'
+    titel: Bausteine zu einer Erkenntnis des Mysteriums von Golgatha
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sinnesänderung
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Das «Ändert den Sinn» des Täufers ausgelegt (14.4.1917).
+    beleg: [GA-Suche]
+  - ga: '118'
+    titel: Das Ereignis der Christus-Erscheinung in der ätherischen Welt
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sinnesänderung
+    leitmotiv: true
+    gedankenfehler: []
+    warum: 'Die Reiche der Himmel kommen an das Ich heran: das Täuferwort für die Gegenwart.'
+    beleg: [GA-Suche]
+  - ga: '130'
+    titel: Das esoterische Christentum und die geistige Führung der Menschheit
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sinnesänderung
+    leitmotiv: false
+    gedankenfehler: [8, 11, 32]
+    warum: Täuferwort; Glaube, Liebe, Hoffnung; Grundstimmung gegenüber dem Karma.
+    beleg: [GA-Suche]
+  - ga: '108'
+    titel: Die Beantwortung von Welt- und Lebensfragen durch Anthroposophie
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29, 30]
+    warum: 'Praktische Ausbildung des Denkens: Denkgewohnheiten sind noch kein Denken.'
+    beleg: [GA-Suche]
+  - ga: '62'
+    titel: Ergebnisse der Geistesforschung
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [4, 5, 33]
+    warum: Irrtümer der Geistesforschung; Furcht in den Seelentiefen; Wahrhaftigkeit.
+    beleg: [GA-Suche]
+  - ga: '151'
+    titel: Der menschliche und der kosmische Gedanke
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29, 33]
+    warum: 'Zwölf Weltanschauungen: Wahrheit als Gesamtumfang.'
+    beleg: [Vorwissen]
+  - ga: '164'
+    titel: Der Wert des Denkens für eine den Menschen befriedigende Erkenntnis
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29]
+    warum: Wert und Grenzen des Denkens.
+    beleg: [Verzeichnis]
+  - ga: '335'
+    titel: Die Krisis der Gegenwart und der Weg zu gesundem Denken
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29]
+    warum: Gesundes Denken als Zeitforderung.
+    beleg: [Vorwissen]
+  - ga: '162'
+    titel: Kunst- und Lebensfragen im Lichte der Geisteswissenschaft
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [14, 29]
+    warum: Gedanken und Welt; Karma des Materialismus.
+    beleg: [GA-Suche]
+  - ga: '192'
+    titel: Geisteswissenschaftliche Behandlung sozialer und pädagogischer Fragen
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Denken schulen
+    leitmotiv: false
+    gedankenfehler: [29, 30]
+    warum: Tatsachenlogik gegen bloße Begriffslogik.
+    beleg: [GA-Suche]
+  - ga: '55'
+    titel: Die Erkenntnis des Übersinnlichen in unserer Zeit und deren Bedeutung für das heutige Leben
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [1, 11, 26, 31]
+    warum: Ursprung des Leides, Ursprung des Bösen, Krankheit und Tod, Erziehung des Kindes.
+    beleg: [GA-Suche]
+  - ga: '58'
+    titel: Metamorphosen des Seelenlebens – Pfade der Seelenerlebnisse, Erster Teil
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [5, 10, 24, 33]
+    warum: Mission des Zornes, Mission der Wahrheit, Charakter, Egoismus.
+    beleg: [GA-Suche]
+  - ga: '59'
+    titel: Metamorphosen des Seelenlebens – Pfade der Seelenerlebnisse, Zweiter Teil
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [15, 19, 22]
+    warum: Lachen und Weinen, Gewissen, positiver und negativer Mensch.
+    beleg: [Vorwissen]
+  - ga: '116'
+    titel: Der Christus-Impuls und die Entwickelung des Ich-Bewusstseins
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [8, 22]
+    warum: Entstehung des Gewissens; Karma in den Einzelheiten des Lebens.
+    beleg: [Verzeichnis]
+  - ga: '133'
+    titel: Der irdische und der kosmische Mensch
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [22, 48]
+    warum: Erstaunen, Mitgefühl und Gewissen.
+    beleg: [GA-Suche]
+  - ga: '257'
+    titel: Anthroposophische Gemeinschaftsbildung
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [16, 23, 25]
+    warum: Gemeinschaft; Erwachen am anderen Menschen.
+    beleg: [Vorwissen]
+  - ga: '107'
+    titel: Geisteswissenschaftliche Menschenkunde
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [15, 19]
+    warum: Lachen und Weinen, Vergessen, Egoismus.
+    beleg: [Vorwissen]
+  - ga: '115'
+    titel: Anthroposophie – Psychosophie – Pneumatosophie
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [10, 11, 15]
+    warum: 'Seelenleben: Urteilen, Begehren, Gefühl.'
+    beleg: [Verzeichnis]
+  - ga: '136'
+    titel: Die geistigen Wesenheiten in den Himmelskörpern und Naturreichen
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Seelenleben
+    leitmotiv: false
+    gedankenfehler: [35, 48]
+    warum: Mitleid und Liebe als Hinüberleben in den anderen; Hierarchien.
+    beleg: [GA-Suche]
+  - ga: '120'
+    titel: Die Offenbarungen des Karma
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [8, 11, 21, 34]
+    warum: 'Karma statt Opferrolle: Krankheit, Unfall, Mann und Frau, freier Wille.'
+    beleg: [Verzeichnis]
+  - ga: '182'
+    titel: Der Tod als Lebenswandlung
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31, 35]
+    warum: Tod als Wandlung; «Was tut der Engel in unserem Astralleib?»
+    beleg: [GA-Suche]
+  - ga: '102'
+    titel: Das Hereinwirken geistiger Wesenheiten in den Menschen
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [5, 35]
+    warum: Lüge als eine Art Mord; geistige Wesen als Wirklichkeit.
+    beleg: [GA-Suche]
+  - ga: '135'
+    titel: Wiederverkörperung und Karma und ihre Bedeutung für die Kultur der Gegenwart
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [8, 34]
+    warum: Übungen, um Karma und frühere Erdenleben denkend zu erfassen.
+    beleg: [Verzeichnis]
+  - ga: '140'
+    titel: Okkulte Untersuchungen über das Leben zwischen Tod und neuer Geburt
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31]
+    warum: Leben nach dem Tod; Verbindung von Lebenden und Toten.
+    beleg: [Verzeichnis]
+  - ga: '168'
+    titel: Die Verbindung zwischen Lebenden und Toten
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: true
+    gedankenfehler: [31]
+    warum: Die Toten als Wirklichkeit im Leben; nennt Johanna rund 20-mal.
+    beleg: [Verzeichnis, Volltext]
+  - ga: '181'
+    titel: Erdensterben und Weltenleben. Anthroposophische Lebensgaben
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31, 42]
+    warum: Zusammenhang mit den Toten; Mensch und Tier, Darwinismus.
+    beleg: [GA-Suche]
+  - ga: '235'
+    titel: Esoterische Betrachtungen karmischer Zusammenhänge, Band I
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [8, 34]
+    warum: Grundlegung von Karma und Schicksal.
+    beleg: [Verzeichnis]
+  - ga: '110'
+    titel: Geistige Hierarchien und ihre Widerspiegelung in der physischen Welt
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [35]
+    warum: Die Hierarchien im Zusammenhang.
+    beleg: [Verzeichnis]
+  - ga: '141'
+    titel: Das Leben zwischen dem Tode und der neuen Geburt im Verhältnis zu den kosmischen Tatsachen
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [31, 34]
+    warum: Leben zwischen Tod und neuer Geburt.
+    beleg: [Verzeichnis]
+  - ga: '153'
+    titel: Inneres Wesen des Menschen und Leben zwischen Tod und neuer Geburt
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [5, 31]
+    warum: Was die Lüge nach dem Tod bewirkt.
+    beleg: [GA-Suche]
+  - ga: '157a'
+    titel: Schicksalsbildung und Leben nach dem Tode
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [8, 31]
+    warum: Schicksalsbildung.
+    beleg: [Verzeichnis]
+  - ga: '205'
+    titel: Menschenwerden, Weltenseele und Weltengeist – Erster Teil
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [35]
+    warum: Engel und Schlaf hängen von der Gesinnung des Menschen ab.
+    beleg: [GA-Suche]
+  - ga: '236'
+    titel: Esoterische Betrachtungen karmischer Zusammenhänge, Band II
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Tod, Karma, Engel
+    leitmotiv: false
+    gedankenfehler: [8, 34]
+    warum: Karma im Einzelleben.
+    beleg: [Verzeichnis]
+  - ga: '217'
+    titel: Geistige Wirkenskräfte im Zusammenleben von alter und junger Generation. Pädagogischer Jugendkurs
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1, 25, 29]
+    warum: 'An die junge Generation: lebendiges Denken, Vertrauen, Michael und der Drache. Passt zur jungen Johanna.'
+    beleg: [Vorwissen]
+  - ga: '297a'
+    titel: Erziehung zum Leben. Selbsterziehung und pädagogische Praxis
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1, 40, 47]
+    warum: Autorität und Freiheit; sittliche Erziehung aus Dankbarkeit und Liebe.
+    beleg: [GA-Suche]
+  - ga: '293'
+    titel: Allgemeine Menschenkunde als Grundlage der Pädagogik
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1]
+    warum: Menschenkunde als Grundlage der Erziehung.
+    beleg: [Vorwissen]
+  - ga: '294'
+    titel: Erziehungskunst. Methodisch-Didaktisches
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1, 37]
+    warum: Die Sprache ist nicht von Menschen aufgebaut.
+    beleg: [GA-Suche]
+  - ga: '295'
+    titel: Erziehungskunst. Seminarbesprechungen und Lehrplanvorträge
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1, 40]
+    warum: Umgang mit einzelnen Kindern.
+    beleg: [Vorwissen]
+  - ga: '305'
+    titel: Die geistig-seelischen Grundkräfte der Erziehungskunst
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1, 25]
+    warum: Oxford-Kurs; Vertrauen von Mensch zu Mensch als sozialer Impuls.
+    beleg: [GA-Suche]
+  - ga: '309'
+    titel: Anthroposophische Pädagogik und ihre Voraussetzungen
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1, 40]
+    warum: Strafe als Erziehungsmittel ist eine individuelle Frage.
+    beleg: [GA-Suche]
+  - ga: '297'
+    titel: Idee und Praxis der Waldorfschule
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1, 21]
+    warum: Sozial-pädagogische Lebenskraft; Männliches und Weibliches.
+    beleg: [GA-Suche]
+  - ga: '303'
+    titel: Die gesunde Entwickelung des Menschenwesens
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1]
+    warum: Weihnachtskurs für Lehrer.
+    beleg: [Verzeichnis]
+  - ga: '307'
+    titel: Gegenwärtiges Geistesleben und Erziehung
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1]
+    warum: Erziehung im Zusammenhang des Geisteslebens.
+    beleg: [Verzeichnis]
+  - ga: '308'
+    titel: Die Methodik des Lehrens und die Lebensbedingungen des Erziehens
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Erziehung und Jugend
+    leitmotiv: false
+    gedankenfehler: [1]
+    warum: Der Erzieher als Vorbild für Wahr, Schön und Gut.
+    beleg: [GA-Suche]
+  - ga: '54'
+    titel: Die Welträtsel und die Anthroposophie
+    art: vortrag
+    rang: sekundaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [7, 21]
+    warum: Bruderschaft und Daseinskampf; Die Frauenfrage.
+    beleg: [GA-Suche]
+  - ga: '68d'
+    titel: Das Wesen des Menschen im Lichte der Geisteswissenschaft
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [21, 46, 47]
+    warum: Die Frauenfrage; Mann, Weib und Kind.
+    beleg: [GA-Suche]
+  - ga: '186'
+    titel: Die soziale Grundforderung unserer Zeit – In geänderter Zeitlage
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [13, 39, 41]
+    warum: Arbeit und Einkommen; soziale und antisoziale Triebe.
+    beleg: [Verzeichnis]
+  - ga: '191'
+    titel: Soziales Verständnis aus geisteswissenschaftlicher Erkenntnis
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [6, 12]
+    warum: Macht und soziales Urteil.
+    beleg: [Verzeichnis]
+  - ga: '340'
+    titel: Nationalökonomischer Kurs
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [13, 41, 44]
+    warum: Geld, Arbeit und Eigentum.
+    beleg: [Vorwissen]
+  - ga: '189'
+    titel: Die soziale Frage als Bewusstseinsfrage
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [12, 29]
+    warum: Soziales Denken.
+    beleg: [Verzeichnis]
+  - ga: '190'
+    titel: Vergangenheits- und Zukunftsimpulse im sozialen Geschehen
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [13, 39]
+    warum: Arbeit und Wirtschaft.
+    beleg: [Verzeichnis]
+  - ga: '193'
+    titel: Der innere Aspekt des sozialen Rätsels
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: true
+    nehmen: offen
+    themenfeld: Soziales Leben
+    leitmotiv: false
+    gedankenfehler: [12, 26]
+    warum: Luziferische und ahrimanische Kräfte im Sozialen.
+    beleg: [Vorwissen]
+  - ga: '347'
+    titel: Die Erkenntnis des Menschenwesens nach Leib, Seele und Geist
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Arbeitervorträge
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Vorträge für die Arbeiter am Goetheanumbau.
+    beleg: [Vorwissen]
+  - ga: '348'
+    titel: Über Gesundheit und Krankheit
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Arbeitervorträge
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Vorträge für die Arbeiter am Goetheanumbau.
+    beleg: [Vorwissen]
+  - ga: '349'
+    titel: Vom Leben des Menschen und der Erde
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Arbeitervorträge
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Vorträge für die Arbeiter am Goetheanumbau.
+    beleg: [Vorwissen]
+  - ga: '350'
+    titel: Rhythmen im Kosmos und im Menschenwesen
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Arbeitervorträge
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Vorträge für die Arbeiter am Goetheanumbau.
+    beleg: [Vorwissen]
+  - ga: '351'
+    titel: Mensch und Welt. Das Wirken des Geistes in der Natur
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Arbeitervorträge
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Vorträge für die Arbeiter am Goetheanumbau.
+    beleg: [Vorwissen]
+  - ga: '352'
+    titel: Natur und Mensch in geisteswissenschaftlicher Betrachtung
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Arbeitervorträge
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Vorträge für die Arbeiter am Goetheanumbau.
+    beleg: [Vorwissen]
+  - ga: '353'
+    titel: Die Geschichte der Menschheit und die Weltanschauungen der Kulturvölker
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Arbeitervorträge
+    leitmotiv: true
+    gedankenfehler: []
+    warum: Vorträge für die Arbeiter am Goetheanumbau; erwähnt Johanna.
+    beleg: [Volltext]
+  - ga: '354'
+    titel: Die Schöpfung der Welt und des Menschen
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Arbeitervorträge
+    leitmotiv: false
+    gedankenfehler: []
+    warum: Vorträge für die Arbeiter am Goetheanumbau.
+    beleg: [Vorwissen]
+  - ga: '173'
+    titel: Zeitgeschichtliche Betrachtungen. Das Karma der Unwahrhaftigkeit
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Technik, Krieg, Böses
+    leitmotiv: false
+    gedankenfehler: [5, 14]
+    warum: Hintergründe des Krieges; Unwahrhaftigkeit als Zeitkrankheit.
+    beleg: [Verzeichnis]
+  - ga: '203'
+    titel: Die Verantwortung des Menschen für die Weltentwickelung
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Technik, Krieg, Böses
+    leitmotiv: false
+    gedankenfehler: [9, 17]
+    warum: Technik als Arbeit im Toten der Natur; Verantwortung.
+    beleg: [GA-Suche]
+  - ga: '202'
+    titel: Die Brücke zwischen der Weltgeistigkeit und dem Physischen des Menschen
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Technik, Krieg, Böses
+    leitmotiv: false
+    gedankenfehler: [9, 32]
+    warum: Ahrimanisierung der Welt; Freiheit und Liebe.
+    beleg: [GA-Suche]
+  - ga: '275'
+    titel: Kunst im Lichte der Mysterienweisheit
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Technik, Krieg, Böses
+    leitmotiv: false
+    gedankenfehler: [9, 45]
+    warum: Vortrag «Technik und Kunst».
+    beleg: [Verzeichnis]
+  - ga: '60'
+    titel: Antworten der Geisteswissenschaft auf die großen Fragen des Daseins
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sprache, Tier, Zeit
+    leitmotiv: false
+    gedankenfehler: [31, 42]
+    warum: Menschenseele und Tierseele; Menschengeist und Tiergeist.
+    beleg: [Verzeichnis]
+  - ga: '201'
+    titel: Entsprechungen zwischen Mikrokosmos und Makrokosmos
+    art: vortrag
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    themenfeld: Sprache, Tier, Zeit
+    leitmotiv: false
+    gedankenfehler: [42]
+    warum: Mensch und Tier, Darwinismus.
+    beleg: [Verzeichnis]
+  - ga: '121'
+    titel: Die Mission einzelner Volksseelen im Zusammenhange mit der germanisch-nordischen Mythologie
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sprache, Tier, Zeit
+    leitmotiv: false
+    gedankenfehler: [14, 37]
+    warum: Volksgeister und Sprache; Täuferwort.
+    beleg: [GA-Suche]
+  - ga: '222'
+    titel: Die Impulsierung des weltgeschichtlichen Geschehens durch geistige Mächte
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sprache, Tier, Zeit
+    leitmotiv: false
+    gedankenfehler: [20, 37]
+    warum: Verhältnis des Menschen zur Sprache.
+    beleg: [GA-Suche]
+  - ga: '224'
+    titel: Die menschliche Seele in ihrem Zusammenhang mit göttlich-geistigen Individualitäten
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sprache, Tier, Zeit
+    leitmotiv: true
+    gedankenfehler: [35, 37]
+    warum: Der Sprachgenius gehört zu den Erzengeln; Michaelfest der Zukunft.
+    beleg: [GA-Suche, Volltext]
+  - ga: '230'
+    titel: Der Mensch als Zusammenklang des schaffenden, bildenden und gestaltenden Weltenwortes
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sprache, Tier, Zeit
+    leitmotiv: true
+    gedankenfehler: [42]
+    warum: Mensch und Tierreich; Vortrag zum Michael-Impuls.
+    beleg: [Verzeichnis]
+  - ga: '299'
+    titel: Geisteswissenschaftliche Sprachbetrachtungen
+    art: vortrag
+    rang: sekundaer
+    stufe: reserve
+    im_repo: false
+    nehmen: offen
+    themenfeld: Sprache, Tier, Zeit
+    leitmotiv: false
+    gedankenfehler: [37]
+    warum: Sprachwissenschaftlicher Kurs.
+    beleg: [Verzeichnis]
+  weitere_quellen:
+  - werk: Parzival
+    autor: Wolfram von Eschenbach
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: []
+    warum: Als Unterboden für die Gedankenfehler erwogen; Steiner verbindet Johanna über den Percival-Brief damit.
+  - werk: Die Erziehung des Menschengeschlechts
+    autor: Gotthold Ephraim Lessing
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [1, 34, 40]
+    warum: Erziehung, Lohn und Strafe, wiederholte Erdenleben.
+    beleg: [Vorwissen]
+  - werk: Das Märchen von der grünen Schlange und der schönen Lilie
+    autor: Johann Wolfgang Goethe
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: []
+    warum: Goethes Antwort auf die Ästhetischen Briefe in Bildern.
+  - werk: Über die ästhetische Erziehung des Menschen, in einer Reihe von Briefen
+    autor: Friedrich Schiller
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: []
+    warum: Der Spieltrieb ist die Methode des Assistenten; Steiner stellt die Briefe über alle Dramen.
+  - werk: Die Jungfrau von Orleans
+    autor: Friedrich Schiller
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: []
+    warum: 'Schillers Johanna: geschenkte Inspiration, Verlust und neues Erringen aus eigener Kraft.'
+  - werk: Die Bestimmung des Menschen
+    autor: Johann Gottlieb Fichte
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [8, 17, 31]
+    warum: Vom Zweifel zum eigenen Handeln.
+    beleg: [Vorwissen]
+  - werk: Wer denkt abstrakt?
+    autor: Georg Wilhelm Friedrich Hegel
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [29, 40]
+    warum: Wenige Seiten, idealer Einstieg.
+    beleg: [Vorwissen]
+  - werk: Clara oder Über den Zusammenhang der Natur mit der Geisterwelt
+    autor: Friedrich Wilhelm Joseph Schelling
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [31, 35]
+    warum: Gespräch über Tod und Geisterwelt.
+    beleg: [Vorwissen]
+  - werk: Die Christenheit oder Europa
+    autor: Novalis
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [14]
+    warum: Frieden aus einer gemeinsamen geistigen Mitte.
+    beleg: [Vorwissen]
+  - werk: The Cathedral and the Bazaar
+    autor: Eric S. Raymond
+    rang: primaer
+    stufe: kern
+    im_repo: true
+    nehmen: offen
+    gedankenfehler: [6, 39]
+    warum: Zusammenarbeit ohne Rangordnung; Arbeit aus eigenem Antrieb.
+    beleg: [Vorwissen]
+  - werk: Gewaltfreie Kommunikation
+    autor: Marshall B. Rosenberg
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [10, 20, 22, 40]
+    warum: Wut, Worte, Schuld, Bedürfnisse und Strafe. Urheberrechtlich geschützt, Rechte klären.
+    beleg: [Vorwissen]
+  - werk: Eine andere Kindheit
+    autor: Iris Johansson
+    rang: primaer
+    stufe: kern
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [1]
+    warum: Innerer, menschenbezogener Weg. Urheberrechtlich geschützt, Rechte klären.
+    beleg: [Vorwissen]
+  - werk: Akten des Prozesses von Rouen 1431
+    autor: Prozessakten
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: []
+    warum: Johannas eigene Antworten auf die Fangfragen der Theologen. Übersetzung und Rechte vorher klären.
+  - werk: Eine Duplik
+    autor: Gotthold Ephraim Lessing
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [2, 30, 33]
+    warum: Das Streben nach Wahrheit zählt mehr als ihr Besitz.
+    beleg: [Vorwissen]
+  - werk: Nathan der Weise
+    autor: Gotthold Ephraim Lessing
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [14, 30, 33]
+    warum: Ringparabel, Wahrheit und Streit.
+    beleg: [Vorwissen]
+  - werk: Ernst und Falk. Gespräche für Freimäurer
+    autor: Gotthold Ephraim Lessing
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [6, 14]
+    warum: Staat, Trennung und Zusammenleben.
+    beleg: [Vorwissen]
+  - werk: Die Anweisung zum seligen Leben
+    autor: Johann Gottlieb Fichte
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [3, 11, 32]
+    warum: Liebe und erfülltes Leben.
+    beleg: [Vorwissen]
+  - werk: Einige Vorlesungen über die Bestimmung des Gelehrten
+    autor: Johann Gottlieb Fichte
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    gedankenfehler: [6, 39]
+    warum: Gesellschaft ohne Herrschaft, Arbeit an sich selbst. Vermutlich unter etwas anderem Titel schon im Repo, prüfen.
+    beleg: [Vorwissen]
+  - werk: Der Geist des Christentums und sein Schicksal
+    autor: Georg Wilhelm Friedrich Hegel
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [22, 26, 32, 40]
+    warum: Schuld, Strafe, Versöhnung, Liebe.
+    beleg: [Vorwissen]
+  - werk: Phänomenologie des Geistes (Einleitung; Herrschaft und Knechtschaft)
+    autor: Georg Wilhelm Friedrich Hegel
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [2, 39, 47]
+    warum: Furcht vor dem Irrtum, Abhängigkeit.
+    beleg: [Vorwissen]
+  - werk: Grundlinien der Philosophie des Rechts (Abschnitte zur Strafe)
+    autor: Georg Wilhelm Friedrich Hegel
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [40]
+    warum: 'Strafe verteidigt, aber nicht als Erziehungsmittel: Stoff für ein Streitgespräch.'
+    beleg: [Vorwissen]
+  - werk: Philosophische Untersuchungen über das Wesen der menschlichen Freiheit
+    autor: Friedrich Wilhelm Joseph Schelling
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [8, 22, 26]
+    warum: Das Böse und die Freiheit.
+    beleg: [Vorwissen]
+  - werk: Die Weltalter
+    autor: Friedrich Wilhelm Joseph Schelling
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: [36]
+    warum: Jedes Ding hat seine eigene Zeit.
+    beleg: [Vorwissen]
+  - werk: Blüthenstaub
+    autor: Novalis
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: []
+    warum: Fragmente; kurze, offene Gedanken.
+    beleg: [Vorwissen]
+  - werk: Heinrich von Ofterdingen
+    autor: Novalis
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: false
+    nehmen: offen
+    gedankenfehler: []
+    warum: Roman der Suche nach der blauen Blume.
+    beleg: [Vorwissen]
+  - werk: How to Become a Hacker
+    autor: Eric S. Raymond
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    gedankenfehler: [39]
+    warum: Haltung und freiwillige Arbeit.
+    beleg: [Vorwissen]
+  - werk: A Brief History of Hackerdom
+    autor: Eric S. Raymond
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    gedankenfehler: []
+    warum: Herkunft der Open-Source-Kultur.
+    beleg: [Vorwissen]
+  - werk: Free Software, Free Society
+    autor: Richard M. Stallman
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    gedankenfehler: [7, 13]
+    warum: Teilen statt besitzen.
+    beleg: [Vorwissen]
+  - werk: 'Code: Version 2.0'
+    autor: Lawrence Lessig
+    rang: sekundaer
+    stufe: ausbau
+    im_repo: true
+    nehmen: offen
+    gedankenfehler: [9]
+    warum: Technik ist gestaltet und gestaltet uns.
+    beleg: [Vorwissen]
+  luecken:
+  - gedankenfehler: [18, 27, 38, 43]
+    thema: Enttäuschung, Gerechtigkeit, Sensualität, Trennung
+    befund: Keine Quelle in der Liste. In den Schriften Steiners bei der Auszählung nichts Tragendes gefunden.
+  - gedankenfehler: [46]
+    thema: Monogamie
+    befund: Nur GA 68d; wenig direkte Stellen.
+  - gedankenfehler: [3]
+    thema: Zufriedenheit
+    befund: Nur Fichte, Die Anweisung zum seligen Leben (aus Vorwissen, prüfen).
+  - gedankenfehler: [40]
+    thema: Strafe
+    befund: In den Schriften Steiners nichts Tragendes; Vorträge, Lessing, Hegel und Rosenberg.
+  - gedankenfehler: [45]
+    thema: Videospiele
+    befund: Keine direkte Stelle. Zugang über das Spiel des Kindes (GA 36), Technik (GA 26, GA 275) und Schillers Spieltrieb.
