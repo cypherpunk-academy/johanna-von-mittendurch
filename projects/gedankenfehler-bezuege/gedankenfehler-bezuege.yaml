@@ -142,3 +142,44 @@ bezuege:
         beleg: GA 14, S. 452 (Der Seelen Erwachen, 3. Bild)
       - satz: 'Angst und Schrecken ergreifen Capesius, noch ehe er erfasst, was er bei den gelesenen Worten denken soll.'
         beleg: GA 14, S. 164 (Die Prüfung der Seele, 1. Bild)
+
+  - nummer: 5
+    gedankenfehler: Ich kann gegen andere gewinnen.
+    philosophie_der_freiheit:
+      - satz: 'Menschen unterscheiden sich nicht dadurch, dass sie in verschiedenen Geisteswelten leben, sondern dadurch, dass jeder aus derselben Welt der Ideen andere Einfälle empfängt.'
+        beleg: GA 4, S. 165–166
+      - satz: 'Wer frei aus eigenen Ideen handelt, begegnet dem anderen im gleichen Streben, ein Aufeinanderprallen ist zwischen freien Menschen ausgeschlossen.'
+        beleg: GA 4, S. 166
+      - satz: 'Aus Liebe zur eigenen Tat handeln und den anderen in seinem Wollen verstehen und leben lassen, nennt Steiner den Grundsatz freier Menschen.'
+        beleg: GA 4, S. 166
+      - satz: 'Im Naturleben gibt es den Kampf ums Dasein, weil alles Lebendige seine Triebe entfalten will und nur aufgibt, wen die Schwierigkeiten ersticken.'
+        beleg: GA 4, S. 227
+        spannung: true
+    theosophie:
+      - satz: 'Wer sich auf Kosten der Welt überschätzt, lässt nur gelten, was seiner Eigenart entspricht, und stößt alles andere zurück.'
+        beleg: GA 9, S. 178–179
+      - satz: 'Wer die Dinge nur danach beurteilt, ob sie ihm nützen oder schaden, ist nach Goethe, den Steiner zustimmend anführt, tausend Irrtümern ausgesetzt.'
+        beleg: GA 9, S. 24
+      - satz: 'Auch das unverständigste Kind hat dem Weisesten etwas zu zeigen, wenn dieser ihm nicht mit seinem Urteil im Weg steht.'
+        beleg: GA 9, S. 177
+    wie_erlangt_man:
+      - satz: 'Wenn die Rose sich schmückt, schmückt sie auch den Garten: Wer sich vervollkommnet, dient damit dem Ganzen.'
+        beleg: GA 10, S. 148
+      - satz: 'Jede Arbeit, auch eine kleine oder unschöne, ist für das Ganze der Menschheit notwendig.'
+        beleg: GA 10, S. 105
+      - satz: 'Wer Erkenntnis nur sucht, um Schätze in sich anzuhäufen, kommt vom Weg ab, wer sie für die Entwicklung der Welt sucht, kommt voran.'
+        beleg: GA 10, S. 28
+      - satz: 'Hasse ich meinen Mitmenschen, ist das ebenso verderblich, wie wenn ich ihn schlage, und was ich in mir verbessere, nützt auch der Welt.'
+        beleg: GA 10, S. 107
+    geheimwissenschaft:
+      - satz: 'Das Wohl und Wehe des Einzelnen hängt mit dem Heil der ganzen Welt zusammen, und wer seine Kräfte nicht entfaltet, schadet allen Wesen in ihr.'
+        beleg: GA 13, S. 46
+      - satz: 'Das Christentum brachte das Ideal einer Brüderlichkeit über alle Sonderinteressen hinweg, weil das innerste Ich bei jedem den gleichen Ursprung hat.'
+        beleg: GA 13, S. 294
+      - satz: 'Selbst den Teil der Menschheit, der sich dem Bösen zuwendet, soll die gute Menschheit am Ende nicht zurücklassen, sondern so umgestalten, dass er mitgehen kann.'
+        beleg: GA 13, S. 411–412
+    mysteriendramen:
+      - satz: 'Ein Krieger, der aus Ruhmbegierde viele Siege errungen hatte, erkämpft im Alter den größten Sieg, der Menschen möglich ist, den über sich selbst.'
+        beleg: GA 14, S. 365 (Der Hüter der Schwelle)
+      - satz: 'Strader fragt sich, ob der äußere Widerstand gegen sein Werk der Ausdruck eines inneren Kampfes ist.'
+        beleg: GA 14, S. 520–521 (Der Seelen Erwachen, 11. Bild)
