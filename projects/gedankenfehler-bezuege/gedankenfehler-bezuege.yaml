@@ -103,3 +103,42 @@ bezuege:
         beleg: GA 14, S. 309 (Der Hüter der Schwelle, 2. Bild)
       - satz: 'Im durchlittenen Leid selbst lag die Macht, die Maria und Johannes weitergeführt hat.'
         beleg: GA 14, S. 110 (Die Pforte der Einweihung, 7. Bild)
+
+  - nummer: 4
+    gedankenfehler: Angst kommt von Gefahr.
+    philosophie_der_freiheit:
+      - satz: 'Ein Gefühl wie das Mitleid stellt sich erst ein, wenn ich mir von dem, worauf es sich richtet, eine Vorstellung gemacht habe.'
+        beleg: GA 4, S. 25
+      - satz: 'Auf der untersten Stufe des Handelns geht die Wahrnehmung unmittelbar in Wollen über, ohne dass ein Gefühl oder ein Begriff dazwischentritt.'
+        beleg: GA 4, S. 151
+      - satz: 'Ein Geräusch weist erst dann über sich hinaus, wenn ich darüber nachdenke und nach seiner Ursache suche, bis ich das Rebhuhn finde.'
+        beleg: GA 4, S. 59
+    theosophie:
+      - satz: 'Mit seinen Gefühlen stellt der Mensch neben die Welt, die von außen auf ihn wirkt, eine zweite, eigene.'
+        beleg: GA 9, S. 31
+      - satz: 'Wer mit einem fertigen Urteil an eine Tatsache herantritt, verschließt sich vor dem, was sie ihm zeigen könnte.'
+        beleg: GA 9, S. 176
+      - satz: 'Wer sich innerlich geschult hat, dem kann ein Schmerz auch etwas über das Wesen sagen, das ihn verursacht.'
+        beleg: GA 9, S. 188
+        spannung: true
+    wie_erlangt_man:
+      - satz: 'Wer lange ahnungslos in einer Gefahr war, bekommt erst Angst, wenn er davon erfährt, obwohl die Gefahr dadurch nicht größer wird.'
+        beleg: GA 10, S. 72
+      - satz: 'Ins Dunkle soll nur weitergehen, wer in der eigenen Lampe genug Brennstoff hat, um es selbst zu durchleuchten.'
+        beleg: GA 10, S. 202
+      - satz: 'Auch angesichts einer Gefahr vergeht die Angst nicht von selbst, man muss sich dazu aufraffen, nur an das zu denken, was zu tun ist.'
+        beleg: GA 10, S. 71
+        spannung: true
+    geheimwissenschaft:
+      - satz: 'Furcht wurde dem Menschen erst möglich, als er nicht mehr voraussehen konnte, was kommt, und die Zukunft für ihn ungewiss wurde.'
+        beleg: GA 13, S. 255–256
+      - satz: 'Auf eine Gefahr zu achten ist richtig, ablegen soll man nur das Sich-Fürchten, das zu nichts führt.'
+        beleg: GA 13, S. 333
+      - satz: 'Dass manche Gefühle überhaupt zu Furcht werden, führt Steiner auf geistige Mächte zurück, die auf den Menschen Einfluss gewonnen haben.'
+        beleg: GA 13, S. 256
+        spannung: true
+    mysteriendramen:
+      - satz: 'Maria rät Strader, den Schreckgestalten standzuhalten und sie mit dem eigenen Licht zu beleuchten, denn sie erscheinen ihm als etwas, das sie nicht sind.'
+        beleg: GA 14, S. 452 (Der Seelen Erwachen, 3. Bild)
+      - satz: 'Angst und Schrecken ergreifen Capesius, noch ehe er erfasst, was er bei den gelesenen Worten denken soll.'
+        beleg: GA 14, S. 164 (Die Prüfung der Seele, 1. Bild)
