@@ -847,7 +847,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [4, 5, 33]
+    gedankenfehler: [4, 7, 33]
     warum: Irrtümer der Geistesforschung; Furcht in den Seelentiefen; Wahrhaftigkeit.
     beleg: [GA-Suche]
   - ga: '151'
@@ -931,7 +931,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [5, 10, 24, 33]
+    gedankenfehler: [7, 10, 24, 33]
     warum: Mission des Zornes, Mission der Wahrheit, Charakter, Egoismus.
     beleg: [GA-Suche]
   - ga: '59'
@@ -1051,7 +1051,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [5, 35]
+    gedankenfehler: [7, 35]
     warum: Lüge als eine Art Mord; geistige Wesen als Wirklichkeit.
     beleg: [GA-Suche]
   - ga: '135'
@@ -1147,7 +1147,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [5, 31]
+    gedankenfehler: [7, 31]
     warum: Was die Lüge nach dem Tod bewirkt.
     beleg: [GA-Suche]
   - ga: '157a'
@@ -1327,7 +1327,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [7, 21]
+    gedankenfehler: [5, 21]
     warum: Bruderschaft und Daseinskampf; Die Frauenfrage.
     beleg: [GA-Suche]
   - ga: '68d'
@@ -1519,7 +1519,7 @@ korpus:
     nehmen: offen
     themenfeld: Technik, Krieg, Böses
     leitmotiv: false
-    gedankenfehler: [5, 14]
+    gedankenfehler: [7, 14]
     warum: Hintergründe des Krieges; Unwahrhaftigkeit als Zeitkrankheit.
     beleg: [Verzeichnis]
   - ga: '203'
@@ -1887,7 +1887,7 @@ korpus:
     stufe: ausbau
     im_repo: true
     nehmen: offen
-    gedankenfehler: [7, 13]
+    gedankenfehler: [5, 13]
     warum: Teilen statt besitzen.
     beleg: [Vorwissen]
   - werk: 'Code: Version 2.0'

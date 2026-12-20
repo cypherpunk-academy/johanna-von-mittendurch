@@ -135,7 +135,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 | GA | Titel | Stufe | Nr. | Warum | Da |
 |---|---|---|---|---|---|
 | 108 | Die Beantwortung von Welt- und Lebensfragen durch Anthroposophie | kern | 29, 30 | Praktische Ausbildung des Denkens: Denkgewohnheiten sind noch kein Denken. | nein |
-| 62 | Ergebnisse der Geistesforschung | ausbau | 4, 5, 33 | Irrtümer der Geistesforschung; Furcht in den Seelentiefen; Wahrhaftigkeit. | nein |
+| 62 | Ergebnisse der Geistesforschung | ausbau | 4, 7, 33 | Irrtümer der Geistesforschung; Furcht in den Seelentiefen; Wahrhaftigkeit. | nein |
 | 151 | Der menschliche und der kosmische Gedanke | ausbau | 29, 33 | Zwölf Weltanschauungen: Wahrheit als Gesamtumfang. | ja |
 | 164 | Der Wert des Denkens für eine den Menschen befriedigende Erkenntnis | ausbau | 29 | Wert und Grenzen des Denkens. | nein |
 | 335 | Die Krisis der Gegenwart und der Weg zu gesundem Denken | ausbau | 29 | Gesundes Denken als Zeitforderung. | ja |
@@ -147,7 +147,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 | GA | Titel | Stufe | Nr. | Warum | Da |
 |---|---|---|---|---|---|
 | 55 | Die Erkenntnis des Übersinnlichen in unserer Zeit und deren Bedeutung für das heutige Leben | kern | 1, 11, 26, 31 | Ursprung des Leides, Ursprung des Bösen, Krankheit und Tod, Erziehung des Kindes. | nein |
-| 58 | Metamorphosen des Seelenlebens – Pfade der Seelenerlebnisse, Erster Teil | kern | 5, 10, 24, 33 | Mission des Zornes, Mission der Wahrheit, Charakter, Egoismus. | nein |
+| 58 | Metamorphosen des Seelenlebens – Pfade der Seelenerlebnisse, Erster Teil | kern | 7, 10, 24, 33 | Mission des Zornes, Mission der Wahrheit, Charakter, Egoismus. | nein |
 | 59 | Metamorphosen des Seelenlebens – Pfade der Seelenerlebnisse, Zweiter Teil | kern | 15, 19, 22 | Lachen und Weinen, Gewissen, positiver und negativer Mensch. | nein |
 | 116 | Der Christus-Impuls und die Entwickelung des Ich-Bewusstseins | ausbau | 8, 22 | Entstehung des Gewissens; Karma in den Einzelheiten des Lebens. | nein |
 | 133 | Der irdische und der kosmische Mensch | ausbau | 22, 48 | Erstaunen, Mitgefühl und Gewissen. | nein |
@@ -162,7 +162,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 |---|---|---|---|---|---|
 | 120 | Die Offenbarungen des Karma | kern | 8, 11, 21, 34 | Karma statt Opferrolle: Krankheit, Unfall, Mann und Frau, freier Wille. | nein |
 | 182 | Der Tod als Lebenswandlung | kern | 31, 35 | Tod als Wandlung; «Was tut der Engel in unserem Astralleib?» | nein |
-| 102 | Das Hereinwirken geistiger Wesenheiten in den Menschen | ausbau | 5, 35 | Lüge als eine Art Mord; geistige Wesen als Wirklichkeit. | nein |
+| 102 | Das Hereinwirken geistiger Wesenheiten in den Menschen | ausbau | 7, 35 | Lüge als eine Art Mord; geistige Wesen als Wirklichkeit. | nein |
 | 135 | Wiederverkörperung und Karma und ihre Bedeutung für die Kultur der Gegenwart | ausbau | 8, 34 | Übungen, um Karma und frühere Erdenleben denkend zu erfassen. | nein |
 | 140 | Okkulte Untersuchungen über das Leben zwischen Tod und neuer Geburt | ausbau | 31 | Leben nach dem Tod; Verbindung von Lebenden und Toten. | nein |
 | 168 | Die Verbindung zwischen Lebenden und Toten ★ | ausbau | 31 | Die Toten als Wirklichkeit im Leben; nennt Johanna rund 20-mal. | nein |
@@ -170,7 +170,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 | 235 | Esoterische Betrachtungen karmischer Zusammenhänge, Band I | ausbau | 8, 34 | Grundlegung von Karma und Schicksal. | nein |
 | 110 | Geistige Hierarchien und ihre Widerspiegelung in der physischen Welt | reserve | 35 | Die Hierarchien im Zusammenhang. | nein |
 | 141 | Das Leben zwischen dem Tode und der neuen Geburt im Verhältnis zu den kosmischen Tatsachen | reserve | 31, 34 | Leben zwischen Tod und neuer Geburt. | nein |
-| 153 | Inneres Wesen des Menschen und Leben zwischen Tod und neuer Geburt | reserve | 5, 31 | Was die Lüge nach dem Tod bewirkt. | nein |
+| 153 | Inneres Wesen des Menschen und Leben zwischen Tod und neuer Geburt | reserve | 7, 31 | Was die Lüge nach dem Tod bewirkt. | nein |
 | 157a | Schicksalsbildung und Leben nach dem Tode | reserve | 8, 31 | Schicksalsbildung. | nein |
 | 205 | Menschenwerden, Weltenseele und Weltengeist – Erster Teil | reserve | 35 | Engel und Schlaf hängen von der Gesinnung des Menschen ab. | nein |
 | 236 | Esoterische Betrachtungen karmischer Zusammenhänge, Band II | reserve | 8, 34 | Karma im Einzelleben. | nein |
@@ -195,7 +195,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 
 | GA | Titel | Stufe | Nr. | Warum | Da |
 |---|---|---|---|---|---|
-| 54 | Die Welträtsel und die Anthroposophie | kern | 7, 21 | Bruderschaft und Daseinskampf; Die Frauenfrage. | nein |
+| 54 | Die Welträtsel und die Anthroposophie | kern | 5, 21 | Bruderschaft und Daseinskampf; Die Frauenfrage. | nein |
 | 68d | Das Wesen des Menschen im Lichte der Geisteswissenschaft | ausbau | 21, 46, 47 | Die Frauenfrage; Mann, Weib und Kind. | nein |
 | 186 | Die soziale Grundforderung unserer Zeit – In geänderter Zeitlage | ausbau | 13, 39, 41 | Arbeit und Einkommen; soziale und antisoziale Triebe. | ja |
 | 191 | Soziales Verständnis aus geisteswissenschaftlicher Erkenntnis | ausbau | 6, 12 | Macht und soziales Urteil. | ja |
@@ -221,7 +221,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 
 | GA | Titel | Stufe | Nr. | Warum | Da |
 |---|---|---|---|---|---|
-| 173 | Zeitgeschichtliche Betrachtungen. Das Karma der Unwahrhaftigkeit | ausbau | 5, 14 | Hintergründe des Krieges; Unwahrhaftigkeit als Zeitkrankheit. | ja |
+| 173 | Zeitgeschichtliche Betrachtungen. Das Karma der Unwahrhaftigkeit | ausbau | 7, 14 | Hintergründe des Krieges; Unwahrhaftigkeit als Zeitkrankheit. | ja |
 | 203 | Die Verantwortung des Menschen für die Weltentwickelung | ausbau | 9, 17 | Technik als Arbeit im Toten der Natur; Verantwortung. | nein |
 | 202 | Die Brücke zwischen der Weltgeistigkeit und dem Physischen des Menschen | reserve | 9, 32 | Ahrimanisierung der Welt; Freiheit und Liebe. | nein |
 | 275 | Kunst im Lichte der Mysterienweisheit | reserve | 9, 45 | Vortrag «Technik und Kunst». | nein |
@@ -257,7 +257,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 | Novalis | Heinrich von Ofterdingen | – | Roman der Suche nach der blauen Blume. | nein |
 | Eric S. Raymond | How to Become a Hacker | 39 | Haltung und freiwillige Arbeit. | ja |
 | Eric S. Raymond | A Brief History of Hackerdom | – | Herkunft der Open-Source-Kultur. | ja |
-| Richard M. Stallman | Free Software, Free Society | 7, 13 | Teilen statt besitzen. | ja |
+| Richard M. Stallman | Free Software, Free Society | 5, 13 | Teilen statt besitzen. | ja |
 | Lawrence Lessig | Code: Version 2.0 | 9 | Technik ist gestaltet und gestaltet uns. | ja |
 
 ## Wer deckt welchen Gedankenfehler ab?
@@ -270,9 +270,9 @@ Zahlen sind GA-Nummern. **Fett** gesetzte Werke anderer Autoren sind primär.
 | 2 | Fehler soll man vermeiden. | 14 | – | Lessing: Eine Duplik; Hegel: Phänomenologie des Geistes |
 | 3 | Ich bin zufrieden, wenn ich habe, was ich haben will. | – | – | Fichte: Die Anweisung zum seligen Leben |
 | 4 | Ich bekomme Angst, weil ich in Gefahr bin. | 10, 16 | 62, 229 | – |
-| 5 | Manchmal hilft es zu lügen. | – | 58, 62, 102, 153, 173 | – |
+| 5 | Ich kann gegen andere gewinnen. | – | 54 | Stallman: Free Software, Free Society |
 | 6 | Wir brauchen Hierarchien, um unser Zusammenleben zu ordnen. | 24, 31 | 191 | **Raymond: The Cathedral and the Bazaar**; Lessing: Ernst und Falk; Fichte: Einige Vorlesungen über die Bestimmung des Gelehrten |
-| 7 | Ich kann gegen andere gewinnen. | – | 54 | Stallman: Free Software, Free Society |
+| 7 | Manchmal hilft es zu lügen. | – | 58, 62, 102, 153, 173 | – |
 | 8 | Ich kann anderen zum Opfer fallen. | – | 116, 120, 130, 135, 157a, 235, 236 | **Fichte: Die Bestimmung des Menschen**; Schelling: Philosophische Untersuchungen über das Wesen der menschlichen Freiheit |
 | 9 | Technik entfremdet den Menschen von der Natur. | 26 | 202, 203, 275 | Lessig: Code: Version 2.0 |
 | 10 | Wir müssen unsere Wut unter Kontrolle halten. | 10 | 58, 115 | **Rosenberg: Gewaltfreie Kommunikation** |
