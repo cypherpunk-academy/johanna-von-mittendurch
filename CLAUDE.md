@@ -32,7 +32,7 @@ Ziel: Jede Stufe hat mindestens einen Band in den Primärwerken und ggf. weitere
 
 ## gedankenfehler.yaml
 
-- `gedankenfehler`: der Irrtum selbst, so kurz, umfassend und zeitlos wie möglich (Maßstab: in 200 Jahren noch gültig).
+- `gedankenfehler`: der Irrtum selbst, so kurz und umfassend wie möglich. Maßstab: Er ist in 200 Jahren noch ein Irrtum.
 - `gedanke`: widerlegt genau diesen Satz und klärt missverständliche Begriffe gleich am Anfang. Einzeilig, in einfachen Anführungszeichen.
 - Maßstab für Stil und Tiefe: Nummer 1.
 
