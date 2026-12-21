@@ -31,7 +31,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [17, 29, 33]
+    gedankenfehler: [25, 33, 43]
     warum: Grundlage des lebendigen Denkens und der Freiheit.
     beleg: [Vorwissen]
   - ga: '9'
@@ -43,7 +43,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31, 34]
+    gedankenfehler: [41, 44]
     warum: Wiederverkörperung und Schicksal als Gedankengang.
     beleg: [Vorwissen]
   - ga: '10'
@@ -55,7 +55,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [4, 10, 29]
+    gedankenfehler: [4, 10, 33]
     warum: Schulung von Denken, Fühlen und Wollen; Furcht und Gelassenheit.
     beleg: [Vorwissen]
   - ga: '13'
@@ -67,7 +67,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31, 34, 35, 36]
+    gedankenfehler: [41, 44, 45, 32]
     warum: Grundwerk zu Schlaf und Tod, wiederholten Erdenleben und Hierarchien; fehlt bisher im Repo.
     beleg: [Vorwissen]
   - ga: '14'
@@ -79,7 +79,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [2, 26, 32]
+    gedankenfehler: [2, 26, 42]
     warum: Irrtum, Liebe und Seelenentwicklung als Drama.
     beleg: [Volltext, Vorwissen]
   - ga: '16'
@@ -91,7 +91,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [4, 31]
+    gedankenfehler: [4, 41]
     warum: Acht Meditationen; viel zu Tod und Furcht.
     beleg: [Volltext]
   - ga: '17'
@@ -103,7 +103,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [29, 32, 34, 48]
+    gedankenfehler: [33, 42, 44, 20]
     warum: Vertrauen ins Denken, Liebefähigkeit, Mitgefühl, wiederholte Erdenleben.
     beleg: [Inhaltsverzeichnis, Volltext]
   - ga: '18'
@@ -115,7 +115,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29, 33]
+    gedankenfehler: [33, 43]
     warum: Geschichte des Denkens; die Denker von Lessing bis Hegel.
     beleg: [Volltext, Vorwissen]
   - ga: '20'
@@ -127,7 +127,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29]
+    gedankenfehler: [33]
     warum: Je ein Kapitel zu Fichte, Schelling und Hegel; eine vergessene Strömung im Geistesleben.
     beleg: [Inhaltsverzeichnis, Volltext]
   - ga: '22'
@@ -151,7 +151,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [12, 13, 39, 41]
+    gedankenfehler: [12, 13, 35, 31]
     warum: Arbeit, Kapital, Eigentum im sozialen Zusammenhang.
     beleg: [Vorwissen]
   - ga: '24'
@@ -163,7 +163,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [6, 12, 14, 39]
+    gedankenfehler: [6, 12, 35]
     warum: Krieg, Macht, Arbeit und Erziehung im sozialen Zusammenhang.
     beleg: [Volltext]
   - ga: '26'
@@ -175,7 +175,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [9, 45]
+    gedankenfehler: [9, 39]
     warum: 'Michael-Briefe: Kosmische Intelligenz wird Menschendenken. Von der Natur zur Unter-Natur (Technik).'
     beleg: [GA-Suche]
   - ga: '31'
@@ -187,7 +187,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [6, 21, 22]
+    gedankenfehler: [6, 21, 17]
     warum: '«Freiheit und Gesellschaft», Literatur zur Frauenfrage, «Alte und neue Moralbegriffe».'
     beleg: [Inhaltsverzeichnis]
   - ga: '34'
@@ -199,7 +199,7 @@ korpus:
     nehmen: offen
     themenfeld: Erziehung und Jugend
     leitmotiv: false
-    gedankenfehler: [1, 33, 39, 41, 42]
+    gedankenfehler: [1, 43, 35, 31, 36]
     warum: Die Erziehung des Kindes; soziales Hauptgesetz.
     beleg: [Vorwissen, Inhaltsverzeichnis, Volltext]
   - ga: '35'
@@ -211,7 +211,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31]
+    gedankenfehler: [41]
     warum: Aufsatz zum Zustand zwischen Tod und neuer Geburt.
     beleg: [Inhaltsverzeichnis]
   - ga: '36'
@@ -223,7 +223,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [1, 29, 45]
+    gedankenfehler: [1, 33, 39]
     warum: Zwei Aufsätze zum Michaelstreit; Goethe und Schiller; das Spiel als ernste Offenbarung des Kindes.
     beleg: [Inhaltsverzeichnis, Volltext]
   - ga: '1'
@@ -247,7 +247,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29]
+    gedankenfehler: [33]
     warum: Was Denken ist.
     beleg: [Volltext]
   - ga: '3'
@@ -259,7 +259,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29]
+    gedankenfehler: [33]
     warum: Vorspiel zur Philosophie der Freiheit.
     beleg: [Volltext]
   - ga: '5'
@@ -307,7 +307,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31]
+    gedankenfehler: [41]
     warum: Häufig zum Tod.
     beleg: [Volltext]
   - ga: '15'
@@ -319,7 +319,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [35]
+    gedankenfehler: [45]
     warum: 'Engel in der Führung der Menschheit. Aus Vorträgen entstanden, von Steiner für den Druck bearbeitet: Grenzfall, könnte auch primär sein.'
     beleg: [GA-Suche]
   - ga: '21'
@@ -343,7 +343,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31]
+    gedankenfehler: [41]
     warum: Schlaf, Tod und Ich-Bewusstsein; von Steiner selbst zusammengefasst.
     beleg: [Inhaltsverzeichnis]
   - ga: '28'
@@ -415,7 +415,7 @@ korpus:
     nehmen: offen
     themenfeld: Johanna und Michael
     leitmotiv: true
-    gedankenfehler: [14, 29]
+    gedankenfehler: [33]
     warum: 'Schlüsselband: Der michaelische Geist wirkt bei Johanna am Verstand vorbei, heute durch das Denken. Irrtum des Verstandes.'
     beleg: [GA-Suche]
   - ga: '159'
@@ -427,7 +427,7 @@ korpus:
     nehmen: offen
     themenfeld: Johanna und Michael
     leitmotiv: true
-    gedankenfehler: [14, 31]
+    gedankenfehler: [41]
     warum: Johanna als Michaels-Diener, Schiller gegen Voltaire, 6. Januar; Krieg als Karma des Materialismus.
     beleg: [GA-Suche]
   - ga: '161'
@@ -451,7 +451,7 @@ korpus:
     nehmen: offen
     themenfeld: Johanna und Michael
     leitmotiv: true
-    gedankenfehler: [36]
+    gedankenfehler: [32]
     warum: Übergang vom vierten zum fünften Zeitraum; Johanna als halb schauender Impuls.
     beleg: [GA-Suche]
   - ga: '180'
@@ -487,7 +487,7 @@ korpus:
     nehmen: offen
     themenfeld: Johanna und Michael
     leitmotiv: true
-    gedankenfehler: [14]
+    gedankenfehler: []
     warum: Johanna und der 6. Januar; Krieg.
     beleg: [GA-Suche]
   - ga: '152'
@@ -511,7 +511,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [1, 14, 42]
+    gedankenfehler: [1, 36]
     warum: Michaels Sieg 1879 und die ahrimanische Denkweise seither; Mensch und Tier; Erziehung.
     beleg: [GA-Suche]
   - ga: '194'
@@ -523,7 +523,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [29]
+    gedankenfehler: [33]
     warum: Der Michael-Impuls in der Kultur der Gegenwart; Grundband zum Michael-Weg.
     beleg: [Verzeichnis, GA-Suche, Volltext]
   - ga: '229'
@@ -547,7 +547,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [34]
+    gedankenfehler: [44]
     warum: Kosmische Intelligenz und Michael-Strömung; Kampf Ahrimans gegen Michael.
     beleg: [GA-Suche]
   - ga: '240'
@@ -559,7 +559,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [34]
+    gedankenfehler: [44]
     warum: Michael will die Intelligenz in den Herzen der Menschen verwalten; Schule von Chartres.
     beleg: [GA-Suche]
   - ga: '174a'
@@ -571,7 +571,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [14]
+    gedankenfehler: []
     warum: Der Sieg Michaels 1879; Hintergründe der Kriegszeit.
     beleg: [GA-Suche, Volltext]
   - ga: '195'
@@ -607,7 +607,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [36]
+    gedankenfehler: [32]
     warum: Michaels Wirken im gegenwärtigen Zeitalter; Raum und Zeit.
     beleg: [GA-Suche, Volltext]
   - ga: '223'
@@ -643,7 +643,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [34]
+    gedankenfehler: [44]
     warum: Michael-Schule; letzte Ansprache zu Elias, Johannes dem Täufer, Raffael, Novalis.
     beleg: [Vorwissen]
   - ga: '158'
@@ -679,7 +679,7 @@ korpus:
     nehmen: offen
     themenfeld: Michael-Weg
     leitmotiv: true
-    gedankenfehler: [31]
+    gedankenfehler: [41]
     warum: Leben nach dem Tod; das Wirken Michaels.
     beleg: [Verzeichnis, Volltext]
   - ga: '226'
@@ -715,7 +715,7 @@ korpus:
     nehmen: offen
     themenfeld: Schiller und Klassik
     leitmotiv: true
-    gedankenfehler: [29]
+    gedankenfehler: [33]
     warum: Goethes geheime Offenbarung (Briefe und Märchen); Die praktische Ausbildung des Denkens.
     beleg: [GA-Suche]
   - ga: '172'
@@ -727,7 +727,7 @@ korpus:
     nehmen: offen
     themenfeld: Schiller und Klassik
     leitmotiv: true
-    gedankenfehler: [39]
+    gedankenfehler: [35]
     warum: Schillers Freiheitsfrage in den Ästhetischen Briefen; Beruf und Arbeit.
     beleg: [GA-Suche]
   - ga: '188'
@@ -787,7 +787,7 @@ korpus:
     nehmen: offen
     themenfeld: Sinnesänderung
     leitmotiv: true
-    gedankenfehler: [22, 32]
+    gedankenfehler: [17, 42]
     warum: 'Täufer: «Ändert eure Seelenverfassung»; Nervosität und Ichheit; Liebe und ihre Bedeutung in der Welt.'
     beleg: [GA-Suche, Vorwissen]
   - ga: '175'
@@ -823,7 +823,7 @@ korpus:
     nehmen: offen
     themenfeld: Sinnesänderung
     leitmotiv: false
-    gedankenfehler: [8, 11, 32]
+    gedankenfehler: [28, 11, 42]
     warum: Täuferwort; Glaube, Liebe, Hoffnung; Grundstimmung gegenüber dem Karma.
     beleg: [GA-Suche]
   - ga: '108'
@@ -835,7 +835,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29, 30]
+    gedankenfehler: [33, 38]
     warum: 'Praktische Ausbildung des Denkens: Denkgewohnheiten sind noch kein Denken.'
     beleg: [GA-Suche]
   - ga: '62'
@@ -847,7 +847,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [4, 7, 33]
+    gedankenfehler: [4, 7, 43]
     warum: Irrtümer der Geistesforschung; Furcht in den Seelentiefen; Wahrhaftigkeit.
     beleg: [GA-Suche]
   - ga: '151'
@@ -859,7 +859,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29, 33]
+    gedankenfehler: [33, 43]
     warum: 'Zwölf Weltanschauungen: Wahrheit als Gesamtumfang.'
     beleg: [Vorwissen]
   - ga: '164'
@@ -871,7 +871,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29]
+    gedankenfehler: [33]
     warum: Wert und Grenzen des Denkens.
     beleg: [Verzeichnis]
   - ga: '335'
@@ -883,7 +883,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29]
+    gedankenfehler: [33]
     warum: Gesundes Denken als Zeitforderung.
     beleg: [Vorwissen]
   - ga: '162'
@@ -895,7 +895,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [14, 29]
+    gedankenfehler: [33]
     warum: Gedanken und Welt; Karma des Materialismus.
     beleg: [GA-Suche]
   - ga: '192'
@@ -907,7 +907,7 @@ korpus:
     nehmen: offen
     themenfeld: Denken schulen
     leitmotiv: false
-    gedankenfehler: [29, 30]
+    gedankenfehler: [33, 38]
     warum: Tatsachenlogik gegen bloße Begriffslogik.
     beleg: [GA-Suche]
   - ga: '55'
@@ -919,7 +919,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [1, 11, 26, 31]
+    gedankenfehler: [1, 11, 26, 41]
     warum: Ursprung des Leides, Ursprung des Bösen, Krankheit und Tod, Erziehung des Kindes.
     beleg: [GA-Suche]
   - ga: '58'
@@ -931,7 +931,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [7, 10, 24, 33]
+    gedankenfehler: [7, 10, 40, 43]
     warum: Mission des Zornes, Mission der Wahrheit, Charakter, Egoismus.
     beleg: [GA-Suche]
   - ga: '59'
@@ -943,7 +943,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [15, 19, 22]
+    gedankenfehler: [15, 19, 17]
     warum: Lachen und Weinen, Gewissen, positiver und negativer Mensch.
     beleg: [Vorwissen]
   - ga: '116'
@@ -955,7 +955,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [8, 22]
+    gedankenfehler: [28, 17]
     warum: Entstehung des Gewissens; Karma in den Einzelheiten des Lebens.
     beleg: [Verzeichnis]
   - ga: '133'
@@ -967,7 +967,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [22, 48]
+    gedankenfehler: [17, 20]
     warum: Erstaunen, Mitgefühl und Gewissen.
     beleg: [GA-Suche]
   - ga: '257'
@@ -979,7 +979,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [16, 23, 25]
+    gedankenfehler: [16, 23, 14]
     warum: Gemeinschaft; Erwachen am anderen Menschen.
     beleg: [Vorwissen]
   - ga: '107'
@@ -1015,7 +1015,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [35, 48]
+    gedankenfehler: [45, 20]
     warum: Mitleid und Liebe als Hinüberleben in den anderen; Hierarchien.
     beleg: [GA-Suche]
   - ga: '120'
@@ -1027,7 +1027,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [8, 11, 21, 34]
+    gedankenfehler: [28, 11, 21, 44]
     warum: 'Karma statt Opferrolle: Krankheit, Unfall, Mann und Frau, freier Wille.'
     beleg: [Verzeichnis]
   - ga: '182'
@@ -1039,7 +1039,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31, 35]
+    gedankenfehler: [41, 45]
     warum: Tod als Wandlung; «Was tut der Engel in unserem Astralleib?»
     beleg: [GA-Suche]
   - ga: '102'
@@ -1051,7 +1051,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [7, 35]
+    gedankenfehler: [7, 45]
     warum: Lüge als eine Art Mord; geistige Wesen als Wirklichkeit.
     beleg: [GA-Suche]
   - ga: '135'
@@ -1063,7 +1063,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [8, 34]
+    gedankenfehler: [28, 44]
     warum: Übungen, um Karma und frühere Erdenleben denkend zu erfassen.
     beleg: [Verzeichnis]
   - ga: '140'
@@ -1075,7 +1075,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31]
+    gedankenfehler: [41]
     warum: Leben nach dem Tod; Verbindung von Lebenden und Toten.
     beleg: [Verzeichnis]
   - ga: '168'
@@ -1087,7 +1087,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: true
-    gedankenfehler: [31]
+    gedankenfehler: [41]
     warum: Die Toten als Wirklichkeit im Leben; nennt Johanna rund 20-mal.
     beleg: [Verzeichnis, Volltext]
   - ga: '181'
@@ -1099,7 +1099,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31, 42]
+    gedankenfehler: [41, 36]
     warum: Zusammenhang mit den Toten; Mensch und Tier, Darwinismus.
     beleg: [GA-Suche]
   - ga: '235'
@@ -1111,7 +1111,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [8, 34]
+    gedankenfehler: [28, 44]
     warum: Grundlegung von Karma und Schicksal.
     beleg: [Verzeichnis]
   - ga: '110'
@@ -1123,7 +1123,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [35]
+    gedankenfehler: [45]
     warum: Die Hierarchien im Zusammenhang.
     beleg: [Verzeichnis]
   - ga: '141'
@@ -1135,7 +1135,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [31, 34]
+    gedankenfehler: [41, 44]
     warum: Leben zwischen Tod und neuer Geburt.
     beleg: [Verzeichnis]
   - ga: '153'
@@ -1147,7 +1147,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [7, 31]
+    gedankenfehler: [7, 41]
     warum: Was die Lüge nach dem Tod bewirkt.
     beleg: [GA-Suche]
   - ga: '157a'
@@ -1159,7 +1159,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [8, 31]
+    gedankenfehler: [28, 41]
     warum: Schicksalsbildung.
     beleg: [Verzeichnis]
   - ga: '205'
@@ -1171,7 +1171,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [35]
+    gedankenfehler: [45]
     warum: Engel und Schlaf hängen von der Gesinnung des Menschen ab.
     beleg: [GA-Suche]
   - ga: '236'
@@ -1183,7 +1183,7 @@ korpus:
     nehmen: offen
     themenfeld: Tod, Karma, Engel
     leitmotiv: false
-    gedankenfehler: [8, 34]
+    gedankenfehler: [28, 44]
     warum: Karma im Einzelleben.
     beleg: [Verzeichnis]
   - ga: '217'
@@ -1195,7 +1195,7 @@ korpus:
     nehmen: offen
     themenfeld: Erziehung und Jugend
     leitmotiv: false
-    gedankenfehler: [1, 25, 29]
+    gedankenfehler: [1, 14, 33]
     warum: 'An die junge Generation: lebendiges Denken, Vertrauen, Michael und der Drache. Passt zur jungen Johanna.'
     beleg: [Vorwissen]
   - ga: '297a'
@@ -1207,7 +1207,7 @@ korpus:
     nehmen: offen
     themenfeld: Erziehung und Jugend
     leitmotiv: false
-    gedankenfehler: [1, 40, 47]
+    gedankenfehler: [1, 27, 22]
     warum: Autorität und Freiheit; sittliche Erziehung aus Dankbarkeit und Liebe.
     beleg: [GA-Suche]
   - ga: '293'
@@ -1243,7 +1243,7 @@ korpus:
     nehmen: offen
     themenfeld: Erziehung und Jugend
     leitmotiv: false
-    gedankenfehler: [1, 40]
+    gedankenfehler: [1, 27]
     warum: Umgang mit einzelnen Kindern.
     beleg: [Vorwissen]
   - ga: '305'
@@ -1255,7 +1255,7 @@ korpus:
     nehmen: offen
     themenfeld: Erziehung und Jugend
     leitmotiv: false
-    gedankenfehler: [1, 25]
+    gedankenfehler: [1, 14]
     warum: Oxford-Kurs; Vertrauen von Mensch zu Mensch als sozialer Impuls.
     beleg: [GA-Suche]
   - ga: '309'
@@ -1267,7 +1267,7 @@ korpus:
     nehmen: offen
     themenfeld: Erziehung und Jugend
     leitmotiv: false
-    gedankenfehler: [1, 40]
+    gedankenfehler: [1, 27]
     warum: Strafe als Erziehungsmittel ist eine individuelle Frage.
     beleg: [GA-Suche]
   - ga: '297'
@@ -1339,7 +1339,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [21, 46, 47]
+    gedankenfehler: [21, 29, 22]
     warum: Die Frauenfrage; Mann, Weib und Kind.
     beleg: [GA-Suche]
   - ga: '186'
@@ -1351,7 +1351,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [13, 39, 41]
+    gedankenfehler: [13, 35, 31]
     warum: Arbeit und Einkommen; soziale und antisoziale Triebe.
     beleg: [Verzeichnis]
   - ga: '191'
@@ -1375,7 +1375,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [13, 41, 44]
+    gedankenfehler: [13, 31, 34]
     warum: Geld, Arbeit und Eigentum.
     beleg: [Vorwissen]
   - ga: '189'
@@ -1387,7 +1387,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [12, 29]
+    gedankenfehler: [12, 33]
     warum: Soziales Denken.
     beleg: [Verzeichnis]
   - ga: '190'
@@ -1399,7 +1399,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [13, 39]
+    gedankenfehler: [13, 35]
     warum: Arbeit und Wirtschaft.
     beleg: [Verzeichnis]
   - ga: '193'
@@ -1519,7 +1519,7 @@ korpus:
     nehmen: offen
     themenfeld: Technik, Krieg, Böses
     leitmotiv: false
-    gedankenfehler: [7, 14]
+    gedankenfehler: [7]
     warum: Hintergründe des Krieges; Unwahrhaftigkeit als Zeitkrankheit.
     beleg: [Verzeichnis]
   - ga: '203'
@@ -1531,7 +1531,7 @@ korpus:
     nehmen: offen
     themenfeld: Technik, Krieg, Böses
     leitmotiv: false
-    gedankenfehler: [9, 17]
+    gedankenfehler: [9, 25]
     warum: Technik als Arbeit im Toten der Natur; Verantwortung.
     beleg: [GA-Suche]
   - ga: '202'
@@ -1543,7 +1543,7 @@ korpus:
     nehmen: offen
     themenfeld: Technik, Krieg, Böses
     leitmotiv: false
-    gedankenfehler: [9, 32]
+    gedankenfehler: [9, 42]
     warum: Ahrimanisierung der Welt; Freiheit und Liebe.
     beleg: [GA-Suche]
   - ga: '275'
@@ -1555,7 +1555,7 @@ korpus:
     nehmen: offen
     themenfeld: Technik, Krieg, Böses
     leitmotiv: false
-    gedankenfehler: [9, 45]
+    gedankenfehler: [9, 39]
     warum: Vortrag «Technik und Kunst».
     beleg: [Verzeichnis]
   - ga: '60'
@@ -1567,7 +1567,7 @@ korpus:
     nehmen: offen
     themenfeld: Sprache, Tier, Zeit
     leitmotiv: false
-    gedankenfehler: [31, 42]
+    gedankenfehler: [41, 36]
     warum: Menschenseele und Tierseele; Menschengeist und Tiergeist.
     beleg: [Verzeichnis]
   - ga: '201'
@@ -1579,7 +1579,7 @@ korpus:
     nehmen: offen
     themenfeld: Sprache, Tier, Zeit
     leitmotiv: false
-    gedankenfehler: [42]
+    gedankenfehler: [36]
     warum: Mensch und Tier, Darwinismus.
     beleg: [Verzeichnis]
   - ga: '121'
@@ -1591,7 +1591,7 @@ korpus:
     nehmen: offen
     themenfeld: Sprache, Tier, Zeit
     leitmotiv: false
-    gedankenfehler: [14, 37]
+    gedankenfehler: [37]
     warum: Volksgeister und Sprache; Täuferwort.
     beleg: [GA-Suche]
   - ga: '222'
@@ -1603,7 +1603,7 @@ korpus:
     nehmen: offen
     themenfeld: Sprache, Tier, Zeit
     leitmotiv: false
-    gedankenfehler: [20, 37]
+    gedankenfehler: [8, 37]
     warum: Verhältnis des Menschen zur Sprache.
     beleg: [GA-Suche]
   - ga: '224'
@@ -1615,7 +1615,7 @@ korpus:
     nehmen: offen
     themenfeld: Sprache, Tier, Zeit
     leitmotiv: true
-    gedankenfehler: [35, 37]
+    gedankenfehler: [45, 37]
     warum: Der Sprachgenius gehört zu den Erzengeln; Michaelfest der Zukunft.
     beleg: [GA-Suche, Volltext]
   - ga: '230'
@@ -1627,7 +1627,7 @@ korpus:
     nehmen: offen
     themenfeld: Sprache, Tier, Zeit
     leitmotiv: true
-    gedankenfehler: [42]
+    gedankenfehler: [36]
     warum: Mensch und Tierreich; Vortrag zum Michael-Impuls.
     beleg: [Verzeichnis]
   - ga: '299'
@@ -1657,7 +1657,7 @@ korpus:
     stufe: kern
     im_repo: false
     nehmen: offen
-    gedankenfehler: [1, 34, 40]
+    gedankenfehler: [1, 44, 27]
     warum: Erziehung, Lohn und Strafe, wiederholte Erdenleben.
     beleg: [Vorwissen]
   - werk: Das Märchen von der grünen Schlange und der schönen Lilie
@@ -1690,7 +1690,7 @@ korpus:
     stufe: kern
     im_repo: false
     nehmen: offen
-    gedankenfehler: [8, 17, 31]
+    gedankenfehler: [28, 25, 41]
     warum: Vom Zweifel zum eigenen Handeln.
     beleg: [Vorwissen]
   - werk: Wer denkt abstrakt?
@@ -1699,7 +1699,7 @@ korpus:
     stufe: kern
     im_repo: false
     nehmen: offen
-    gedankenfehler: [29, 40]
+    gedankenfehler: [33, 27]
     warum: Wenige Seiten, idealer Einstieg.
     beleg: [Vorwissen]
   - werk: Clara oder Über den Zusammenhang der Natur mit der Geisterwelt
@@ -1708,7 +1708,7 @@ korpus:
     stufe: kern
     im_repo: false
     nehmen: offen
-    gedankenfehler: [31, 35]
+    gedankenfehler: [41, 45]
     warum: Gespräch über Tod und Geisterwelt.
     beleg: [Vorwissen]
   - werk: Die Christenheit oder Europa
@@ -1717,7 +1717,7 @@ korpus:
     stufe: kern
     im_repo: false
     nehmen: offen
-    gedankenfehler: [14]
+    gedankenfehler: []
     warum: Frieden aus einer gemeinsamen geistigen Mitte.
     beleg: [Vorwissen]
   - werk: The Cathedral and the Bazaar
@@ -1726,7 +1726,7 @@ korpus:
     stufe: kern
     im_repo: true
     nehmen: offen
-    gedankenfehler: [6, 39]
+    gedankenfehler: [6, 35]
     warum: Zusammenarbeit ohne Rangordnung; Arbeit aus eigenem Antrieb.
     beleg: [Vorwissen]
   - werk: Gewaltfreie Kommunikation
@@ -1735,7 +1735,7 @@ korpus:
     stufe: kern
     im_repo: false
     nehmen: offen
-    gedankenfehler: [10, 20, 22, 40]
+    gedankenfehler: [10, 8, 17, 27]
     warum: Wut, Worte, Schuld, Bedürfnisse und Strafe. Urheberrechtlich geschützt, Rechte klären.
     beleg: [Vorwissen]
   - werk: Eine andere Kindheit
@@ -1761,7 +1761,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [2, 30, 33]
+    gedankenfehler: [2, 38, 43]
     warum: Das Streben nach Wahrheit zählt mehr als ihr Besitz.
     beleg: [Vorwissen]
   - werk: Nathan der Weise
@@ -1770,7 +1770,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [14, 30, 33]
+    gedankenfehler: [38, 43]
     warum: Ringparabel, Wahrheit und Streit.
     beleg: [Vorwissen]
   - werk: Ernst und Falk. Gespräche für Freimäurer
@@ -1779,7 +1779,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [6, 14]
+    gedankenfehler: [6]
     warum: Staat, Trennung und Zusammenleben.
     beleg: [Vorwissen]
   - werk: Die Anweisung zum seligen Leben
@@ -1788,7 +1788,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [3, 11, 32]
+    gedankenfehler: [3, 11, 42]
     warum: Liebe und erfülltes Leben.
     beleg: [Vorwissen]
   - werk: Einige Vorlesungen über die Bestimmung des Gelehrten
@@ -1797,7 +1797,7 @@ korpus:
     stufe: ausbau
     im_repo: true
     nehmen: offen
-    gedankenfehler: [6, 39]
+    gedankenfehler: [6, 35]
     warum: Gesellschaft ohne Herrschaft, Arbeit an sich selbst. Vermutlich unter etwas anderem Titel schon im Repo, prüfen.
     beleg: [Vorwissen]
   - werk: Der Geist des Christentums und sein Schicksal
@@ -1806,7 +1806,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [22, 26, 32, 40]
+    gedankenfehler: [17, 26, 42, 27]
     warum: Schuld, Strafe, Versöhnung, Liebe.
     beleg: [Vorwissen]
   - werk: Phänomenologie des Geistes (Einleitung; Herrschaft und Knechtschaft)
@@ -1815,7 +1815,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [2, 39, 47]
+    gedankenfehler: [2, 35, 22]
     warum: Furcht vor dem Irrtum, Abhängigkeit.
     beleg: [Vorwissen]
   - werk: Grundlinien der Philosophie des Rechts (Abschnitte zur Strafe)
@@ -1824,7 +1824,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [40]
+    gedankenfehler: [27]
     warum: 'Strafe verteidigt, aber nicht als Erziehungsmittel: Stoff für ein Streitgespräch.'
     beleg: [Vorwissen]
   - werk: Philosophische Untersuchungen über das Wesen der menschlichen Freiheit
@@ -1833,7 +1833,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [8, 22, 26]
+    gedankenfehler: [28, 17, 26]
     warum: Das Böse und die Freiheit.
     beleg: [Vorwissen]
   - werk: Die Weltalter
@@ -1842,7 +1842,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [36]
+    gedankenfehler: [32]
     warum: Jedes Ding hat seine eigene Zeit.
     beleg: [Vorwissen]
   - werk: Blüthenstaub
@@ -1869,7 +1869,7 @@ korpus:
     stufe: ausbau
     im_repo: true
     nehmen: offen
-    gedankenfehler: [39]
+    gedankenfehler: [35]
     warum: Haltung und freiwillige Arbeit.
     beleg: [Vorwissen]
   - werk: A Brief History of Hackerdom
@@ -1900,18 +1900,18 @@ korpus:
     warum: Technik ist gestaltet und gestaltet uns.
     beleg: [Vorwissen]
   luecken:
-  - gedankenfehler: [18, 27, 38, 43]
+  - gedankenfehler: [18, 24, 30, 46]
     thema: Enttäuschung, Gerechtigkeit, Sensualität, Trennung
     befund: Keine Quelle in der Liste. In den Schriften Steiners bei der Auszählung nichts Tragendes gefunden.
-  - gedankenfehler: [46]
+  - gedankenfehler: [29]
     thema: Monogamie
     befund: Nur GA 68d; wenig direkte Stellen.
   - gedankenfehler: [3]
     thema: Zufriedenheit
     befund: Nur Fichte, Die Anweisung zum seligen Leben (aus Vorwissen, prüfen).
-  - gedankenfehler: [40]
+  - gedankenfehler: [27]
     thema: Strafe
     befund: In den Schriften Steiners nichts Tragendes; Vorträge, Lessing, Hegel und Rosenberg.
-  - gedankenfehler: [45]
+  - gedankenfehler: [39]
     thema: Videospiele
     befund: Keine direkte Stelle. Zugang über das Spiel des Kindes (GA 36), Technik (GA 26, GA 275) und Schillers Spieltrieb.
