@@ -142,3 +142,41 @@ bezuege:
         beleg: GA 14, S. 452 (Der Seelen Erwachen, 3. Bild)
       - satz: 'Angst und Schrecken ergreifen Capesius, noch ehe er erfasst, was er bei den gelesenen Worten denken soll.'
         beleg: GA 14, S. 164 (Die Prüfung der Seele, 1. Bild)
+
+  - nummer: 5
+    gedankenfehler: Ich kann gegen andere gewinnen.
+    philosophie_der_freiheit:
+      - satz: 'Die Ideenwelt, die in mir wirkt, ist dieselbe wie in meinem Mitmenschen, und wer wirklich aus ihr schöpft, begegnet dem anderen im gleichen Streben.'
+        beleg: GA 4, S. 165–166
+      - satz: 'Der Freie verlangt von anderen keine Übereinstimmung, aber er lebt im Vertrauen, dass er sich mit ihnen in seinen Absichten begegnen wird.'
+        beleg: GA 4, S. 166–167
+      - satz: 'Wer das Wohl anderer nur fördert, weil ihm ihr Schaden selbst gefährlich würde, folgt nach Steiner einer bloßen Klugheitsmoral, die noch Egoismus ist.'
+        beleg: GA 4, S. 155
+        spannung: true
+      - satz: 'Der Kampf ums Dasein folgt daraus, dass alles Leben sich entfalten will und nur der aufgibt, dessen Begierden an den Schwierigkeiten ersticken.'
+        beleg: GA 4, S. 227
+        spannung: true
+    theosophie:
+      - satz: 'Nach dem Tod lernt der Mensch erkennen, dass sein eigenes Schicksal nicht von der Gemeinschaft getrennt werden soll, der er angehört, und dass er Glied eines Ganzen ist.'
+        beleg: GA 9, S. 136–137
+      - satz: 'Wer den Gemeinschaften große Dienste leistet, hat sich die Fähigkeit dazu in früheren Leben erworben und zwischen den Leben ausgebildet.'
+        beleg: GA 9, S. 138
+    wie_erlangt_man:
+      - satz: 'Sich zu vervollkommnen ist keine Selbstsucht, denn je vollkommener einer selbst ist, desto besser dient er dem Ganzen: Wenn die Rose sich schmückt, schmückt sie auch den Garten.'
+        beleg: GA 10, S. 148
+      - satz: 'Jede Arbeit kann dem Ganzen der Menschheit dienen, auch eine kleine und unscheinbare.'
+        beleg: GA 10, S. 105
+      - satz: 'Eine Umgebung, die nur vom selbstsüchtigen Kampf ums Dasein erfüllt ist, wirkt auf die Ausbildung der seelischen Organe ein.'
+        beleg: GA 10, S. 99
+    geheimwissenschaft:
+      - satz: 'Über alle Sonderinteressen hinweg erwacht mit dem Christentum das Gefühl, dass das innerste Ich jedes Menschen den gleichen Ursprung hat, und daraus das Ideal umfassender Brüderlichkeit.'
+        beleg: GA 13, S. 294
+      - satz: 'Aus allem, was das Ich in sich entfalten kann, soll Liebe werden, und sie wird sich künftig wie eine neue Naturkraft offenbaren.'
+        beleg: GA 13, S. 415
+      - satz: 'Ein Band, das zwischen zwei Menschen geknüpft ist, bleibt über den Tod hinaus bestehen und führt sie in einem neuen Leben wieder zusammen.'
+        beleg: GA 13, S. 121
+    mysteriendramen:
+      - satz: 'Nur wenn sich das Ziel der eigenen Brüder mit dem der verfolgten Ketzer zu einem Friedenswerk verbindet, kann der Erde Heil erblühen.'
+        beleg: GA 14, S. 232 (Die Prüfung der Seele, 8. Bild)
+      - satz: 'Ein Krieger, der aus Ruhmbegierde viele Siege errang und später alle Mitbürger als Feinde sah, erkämpft im Alter den größten Sieg, der Menschen möglich ist: den über sich selbst.'
+        beleg: GA 14, S. 365–366 (Der Hüter der Schwelle, 7. Bild)
