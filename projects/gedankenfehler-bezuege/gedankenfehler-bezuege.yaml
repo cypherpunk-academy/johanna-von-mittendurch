@@ -1,5 +1,5 @@
 # Bezüge aus fünf Grundwerken Rudolf Steiners zu den Gedankenfehlern (Nummern wie in gedankenfehler.yaml).
-# Fünf Spalten = fünf Bücher. Jeder Bezug ist ein Satz in eigenen Worten, kein Zitat, mit Seite in der Gesamtausgabe.
+# Fünf Spalten = fünf Bücher, dazu bei Bedarf eine sechste für Vorträge (vortraege). Jeder Bezug ist ein Satz in eigenen Worten, kein Zitat, mit Seite in der Gesamtausgabe.
 # Kopie der Arbeitstabelle.
 # spannung: true = die Stelle widerspricht unserem Gedanken oder schränkt ihn ein.
 spalten:
@@ -8,6 +8,7 @@ spalten:
   wie_erlangt_man: Wie erlangt man Erkenntnisse der höheren Welten? (GA 10)
   geheimwissenschaft: Die Geheimwissenschaft im Umriss (GA 13)
   mysteriendramen: Vier Mysteriendramen (GA 14)
+  vortraege: Vorträge aus der Gesamtausgabe (mit Datum im Beleg)
 
 bezuege:
   - nummer: 1
@@ -183,3 +184,21 @@ bezuege:
         beleg: GA 14, S. 365 (Der Hüter der Schwelle)
       - satz: 'Strader fragt sich, ob der äußere Widerstand gegen sein Werk der Ausdruck eines inneren Kampfes ist.'
         beleg: GA 14, S. 520–521 (Der Seelen Erwachen, 11. Bild)
+
+  - nummer: 7
+    gedankenfehler: Manchmal hilft es zu lügen.
+    vortraege:
+      - satz: 'Trifft eine erlogene Darstellung auf das, was von der Tatsache selbst ausgeht, prallen beide aufeinander und zerstören sich gegenseitig, deshalb schadet der Lügende auch sich selbst.'
+        beleg: GA 99, 30. Mai 1907, S. 64
+      - satz: 'Im gewöhnlichen Leben ist die Lüge nur ein Wort, in der seelischen Welt aber stoßen die falsche und die wahre Form zusammen.'
+        beleg: GA 94, 2. Juni 1906, S. 64
+      - satz: 'Schon wer aus Konvention oder aus Rücksicht auf Gesellschaft und Partei die Wahrheit färbt, lügt.'
+        beleg: GA 102, 4. Juni 1908, S. 205–206
+      - satz: 'Bewusst sprechen wir eine Lüge ruhig aus, im Unterbewussten dagegen schmerzt sie und bekommt die Kraft, Wirklichkeit zu werden.'
+        beleg: GA 65, 15. April 1916, S. 660–661
+      - satz: 'Mit einer Lüge errichten wir eine Wand zwischen uns und dem anderen, weil wir das gemeinsame Wissen um die Wahrheit zerreißen.'
+        beleg: GA 125, 11. Dezember 1910, S. 208
+      - satz: 'Nach dem Tod quält uns die Wahrheit, die der Lüge entgegensteht, ausgleichen lässt sich das Unrecht aber nur auf der Erde an dem Menschen, den wir belogen haben.'
+        beleg: GA 153, 14. April 1914, S. 167
+      - satz: 'Jede Lüge lässt eine zurückgestaute Kraft in uns zurück, aus der später der Wille entsteht, sie wiedergutzumachen.'
+        beleg: GA 246, 25. April 1913, S. 499–500
