@@ -1,5 +1,5 @@
 # Bezüge aus fünf Grundwerken Rudolf Steiners zu den Gedankenfehlern (Nummern wie in gedankenfehler.yaml).
-# Fünf Spalten = fünf Bücher, dazu bei Bedarf eine sechste für Vorträge (vortraege). Jeder Bezug ist ein Satz in eigenen Worten, kein Zitat, mit Seite in der Gesamtausgabe.
+# Fünf Spalten = fünf Bücher. Jeder Bezug ist ein Satz in eigenen Worten, kein Zitat, mit Seite in der Gesamtausgabe.
 # Kopie der Arbeitstabelle.
 # spannung: true = die Stelle widerspricht unserem Gedanken oder schränkt ihn ein.
 spalten:
@@ -8,7 +8,6 @@ spalten:
   wie_erlangt_man: Wie erlangt man Erkenntnisse der höheren Welten? (GA 10)
   geheimwissenschaft: Die Geheimwissenschaft im Umriss (GA 13)
   mysteriendramen: Vier Mysteriendramen (GA 14)
-  vortraege: Vorträge aus der Gesamtausgabe (mit Datum im Beleg)
 
 bezuege:
   - nummer: 1
@@ -187,18 +186,39 @@ bezuege:
 
   - nummer: 7
     gedankenfehler: Manchmal hilft es zu lügen.
-    vortraege:
-      - satz: 'Trifft eine erlogene Darstellung auf das, was von der Tatsache selbst ausgeht, prallen beide aufeinander und zerstören sich gegenseitig, deshalb schadet der Lügende auch sich selbst.'
-        beleg: GA 99, 30. Mai 1907, S. 64
-      - satz: 'Im gewöhnlichen Leben ist die Lüge nur ein Wort, in der seelischen Welt aber stoßen die falsche und die wahre Form zusammen.'
-        beleg: GA 94, 2. Juni 1906, S. 64
-      - satz: 'Schon wer aus Konvention oder aus Rücksicht auf Gesellschaft und Partei die Wahrheit färbt, lügt.'
-        beleg: GA 102, 4. Juni 1908, S. 205–206
-      - satz: 'Bewusst sprechen wir eine Lüge ruhig aus, im Unterbewussten dagegen schmerzt sie und bekommt die Kraft, Wirklichkeit zu werden.'
-        beleg: GA 65, 15. April 1916, S. 660–661
-      - satz: 'Mit einer Lüge errichten wir eine Wand zwischen uns und dem anderen, weil wir das gemeinsame Wissen um die Wahrheit zerreißen.'
-        beleg: GA 125, 11. Dezember 1910, S. 208
-      - satz: 'Nach dem Tod quält uns die Wahrheit, die der Lüge entgegensteht, ausgleichen lässt sich das Unrecht aber nur auf der Erde an dem Menschen, den wir belogen haben.'
-        beleg: GA 153, 14. April 1914, S. 167
-      - satz: 'Jede Lüge lässt eine zurückgestaute Kraft in uns zurück, aus der später der Wille entsteht, sie wiedergutzumachen.'
-        beleg: GA 246, 25. April 1913, S. 499–500
+    philosophie_der_freiheit:
+      - satz: 'Es macht einen Unterschied, ob ich einen Beweggrund mit meinem Bewusstsein durchdrungen habe oder ihm folge, ohne klar von ihm zu wissen.'
+        beleg: GA 4, S. 20–21
+      - satz: 'Was ein anderer denkt, gehört auch zu meiner Welt, denn im Denken sind wir verbunden und nur für die Wahrnehmung getrennt.'
+        beleg: GA 4, S. 249–250
+      - satz: 'Wer frei handelt, folgt der Liebe zur Tat und keinem Gebot von außen, auch keinem allgemeinen Verbot.'
+        beleg: GA 4, S. 161–162
+        spannung: true
+    theosophie:
+      - satz: 'Was wahr ist, bleibt wahr, ganz gleich, ob es mir Freude macht und ob ich gerade daran denke.'
+        beleg: GA 9, S. 44–45
+      - satz: 'Was ich gestern getan habe, bleibt mit mir verbunden, lebt in meiner Gegenwart weiter und folgt mir in die Zukunft.'
+        beleg: GA 9, S. 81
+      - satz: 'Eine Tat hinterlässt in der Seele die Notwendigkeit, ihre Folge zu tun, und sie trägt diese in sich, bis es geschehen ist.'
+        beleg: GA 9, S. 85
+    wie_erlangt_man:
+      - satz: 'Wer Unwahres denkt oder redet, zerstört etwas in sich selbst, nämlich in dem Organ, mit dem er Geistiges wahrnehmen könnte.'
+        beleg: GA 10, S. 122
+      - satz: 'Die gute Absicht schützt dabei nicht, so wie sich ein Kind am Feuer auch dann verbrennt, wenn es aus Unwissenheit hineingreift.'
+        beleg: GA 10, S. 122
+      - satz: 'Wer eine Schwäche vor sich selbst entschuldigt, legt sich einen Stein in den Weg, den nur die Wahrheit über sich selbst wieder wegräumt.'
+        beleg: GA 10, S. 92–93
+    geheimwissenschaft:
+      - satz: 'Mit dem Verstand kann man sich über etwas hinwegtäuschen, die Tiefen der Seele machen diese Selbsttäuschung nicht mit.'
+        beleg: GA 13, S. 16–17
+      - satz: 'Wer einem anderen aus Begierde schadet, schädigt auch sich selbst, nur bleibt ihm das im Leben verborgen und wird erst nach dem Tod sichtbar.'
+        beleg: GA 13, S. 104–105
+      - satz: 'Nach dem Tod erlebt der Mensch, wie ihn eine Tat in seiner Entwicklung hemmt, und bringt in ein neues Leben den Trieb mit, ihre Folgen zu verbessern.'
+        beleg: GA 13, S. 127–128
+    mysteriendramen:
+      - satz: 'Der erste Präzeptor erkennt am Ende, dass ihm nur eines zu tun bleibt: dafür zu sorgen, dass seine Kinder die Wahrheit über ihn erfahren, und die Sühne anzunehmen.'
+        beleg: GA 14, S. 239–241 (Die Prüfung der Seele)
+      - satz: 'Maria sieht, dass alte Lebensfehler, die der Mensch unbewusst auf sich geladen hat, sich in gute Taten verwandeln lassen, sobald er sie anschaut.'
+        beleg: GA 14, S. 277–278 (Die Prüfung der Seele)
+      - satz: 'Lucifer sagt über den Ritterbund, eine Wahrheit, der man eine falsche Wendung gibt, sei gefährlicher als der Irrtum.'
+        beleg: GA 14, S. 233 (Die Prüfung der Seele)
