@@ -2,6 +2,7 @@
 # Fünf Spalten = fünf Bücher. Jeder Bezug ist ein Satz in eigenen Worten, kein Zitat, mit Seite in der Gesamtausgabe.
 # Kopie der Arbeitstabelle.
 # spannung: true = die Stelle widerspricht unserem Gedanken oder schränkt ihn ein.
+# weitere_belege = Stellen außerhalb der fünf Bücher, als Material für den Essay, ebenfalls in eigenen Worten.
 spalten:
   philosophie_der_freiheit: Die Philosophie der Freiheit (GA 4)
   theosophie: Theosophie (GA 9)
@@ -212,3 +213,45 @@ bezuege:
         beleg: GA 14, S. 231 (Die Prüfung der Seele, 8. Bild)
       - satz: 'Der mittelalterliche Bund verlangt von seinen Brüdern, ihr Sondersein und Leben zu opfern, um den eigenen Willen ganz in den Geisteswillen zu ergießen.'
         beleg: GA 14, S. 225–226 (Die Prüfung der Seele, 7. Bild)
+
+  - nummer: 7
+    gedankenfehler: Manchmal hilft es zu lügen.
+    philosophie_der_freiheit:
+      - satz: 'Bei der Frage nach der Freiheit kommt es vor allem auf den Menschen an, der aus Erkenntnis handelt.'
+        beleg: GA 4, S. 21
+    theosophie:
+      - satz: 'Was wirklich wahr ist, bleibt wahr, gleich ob ich mich heute damit beschäftige oder mich daran freue.'
+        beleg: GA 9, S. 44–45
+      - satz: 'Ein richtiges Urteil hat den Beifall der Seele, ein falsches ihr Missfallen.'
+        beleg: GA 9, S. 106
+    wie_erlangt_man:
+      - satz: 'Wer Unwahres denkt oder sagt, zerstört etwas in seinem geistigen Sinnesorgan, auch wenn er dabei eine noch so gute Absicht zu haben glaubt.'
+        beleg: GA 10, S. 122–123
+      - satz: 'Wer sich an Wahrheit gegen sich selbst gewöhnt, öffnet sich den Weg zu höherer Einsicht, doch die Versuchung, sich über sich selbst zu täuschen, ist unermesslich groß.'
+        beleg: GA 10, S. 92–93
+      - satz: 'Die eigenen Vorstellungen sollen ein treuer Spiegel der Außenwelt werden, und unrichtige soll man aus der Seele entfernen.'
+        beleg: GA 10, S. 119–120
+    geheimwissenschaft:
+      - satz: 'Ist der Wahrheitssinn gelockert, kann ein Mensch alles Mögliche für geistige Wirklichkeit halten, was nur seine Phantasterei ist.'
+        beleg: GA 13, S. 328
+      - satz: 'Wer mit einem unrichtigen Urteil an einen übersinnlichen Vorgang herantritt, trägt es in ihn hinein, sodass sich der Irrtum nicht mehr sogleich von der Tatsache unterscheiden lässt.'
+        beleg: GA 13, S. 383–384
+    mysteriendramen:
+      - satz: 'Aus Maria klingt die Anklage, sie habe andere täuschen müssen, weil sie zuerst selbst getäuscht worden sei.'
+        beleg: GA 14, S. 71 (Die Pforte der Einweihung, 3. Bild)
+      - satz: 'Maria hält Ahriman entgegen, dass sich der Wahn als Wahrheit maskiert, um Menschen sicher einzufangen.'
+        beleg: GA 14, S. 264 (Die Prüfung der Seele, 11. Bild)
+    weitere_belege:
+      - satz: 'Die Lüge prallt mit dem zusammen, was von der Tatsache selbst ausgeht, und beide zerstören sich; sie ist, geistig gesehen, ein Mord und auch ein Selbstmord, denn wer lügt, legt sich selbst Hindernisse in den Weg.'
+        beleg: GA 99, 30. Mai 1907, S. 64
+      - satz: 'Von außen gesehen ist die Lüge dasselbe wie die Illusion, nur stellt der Mensch bei ihr das Unwirkliche willkürlich gegen die Wirklichkeit.'
+        beleg: GA 196, 10. Januar 1920, S. 34–35
+      - satz: 'Gegen die Absichten hinter einer Verleumdung hilft es nicht, nachzuweisen, dass sie unwahr ist.'
+        beleg: Aufsätze über die Dreigliederung des sozialen Organismus und zur Zeitlage, Ideenabwege und Publizistenmoral, Abs. 12
+      - satz: 'Im gewöhnlichen Leben korrigiert sich der Irrtum auf Schritt und Tritt selbst, weil die Sache ihm widerspricht.'
+        beleg: GA 69e, 3. Januar 1913, S. 197
+      - satz: 'Wer beim Lügen nachlässig ist oder Wohlgefallen daran hat, schickt dieses Gefühl ins Unterbewusstsein hinunter und lässt dadurch etwas in sich verkümmern.'
+        beleg: GA 143, 27. Februar 1912, S. 106–107
+      - satz: 'Die bewusste Lüge ist weniger schlimm als die unbewusste, weil sie sich wieder verbessern lässt.'
+        beleg: GA 201, 9. Mai 1920, S. 202
+        spannung: true
