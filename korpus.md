@@ -20,9 +20,9 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 | 9 | Theosophie | 41, 44 | Wiederverkörperung und Schicksal als Gedankengang. | ja |
 | 10 | Wie erlangt man Erkenntnisse der höheren Welten? | 4, 10, 33 | Schulung von Denken, Fühlen und Wollen; Furcht und Gelassenheit. | ja |
 | 13 | Die Geheimwissenschaft im Umriss | 41, 44, 45, 32 | Grundwerk zu Schlaf und Tod, wiederholten Erdenleben und Hierarchien; fehlt bisher im Repo. | nein |
-| 14 | Vier Mysteriendramen | 2, 26, 42 | Irrtum, Liebe und Seelenentwicklung als Drama. | nein |
+| 14 | Vier Mysteriendramen | 2, 42, 26 | Irrtum, Liebe und Seelenentwicklung als Drama. | nein |
 | 16 | Ein Weg zur Selbsterkenntnis des Menschen | 4, 41 | Acht Meditationen; viel zu Tod und Furcht. | nein |
-| 17 | Die Schwelle der geistigen Welt | 33, 42, 44, 20 | Vertrauen ins Denken, Liebefähigkeit, Mitgefühl, wiederholte Erdenleben. | nein |
+| 17 | Die Schwelle der geistigen Welt | 33, 26, 44, 20 | Vertrauen ins Denken, Liebefähigkeit, Mitgefühl, wiederholte Erdenleben. | nein |
 | 18 | Die Rätsel der Philosophie | 33, 43 | Geschichte des Denkens; die Denker von Lessing bis Hegel. | ja |
 | 20 | Vom Menschenrätsel | 33 | Je ein Kapitel zu Fichte, Schelling und Hegel; eine vergessene Strömung im Geistesleben. | nein |
 | 22 | Goethes Geistesart in ihrer Offenbarung durch seinen Faust und durch das Märchen von der Schlange und der Lilie ★ | – | Steiners eigene Schrift zum Zusammenhang von Ästhetischen Briefen und Märchen. | nein |
@@ -60,7 +60,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 | 1 | Einleitungen zu Goethes Naturwissenschaftlichen Schriften | – | Goethes Art zu denken. | ja |
 | 2 | Grundlinien einer Erkenntnistheorie der Goetheschen Weltanschauung | 33 | Was Denken ist. | ja |
 | 3 | Wahrheit und Wissenschaft | 33 | Vorspiel zur Philosophie der Freiheit. | ja |
-| 5 | Friedrich Nietzsche. Ein Kämpfer gegen seine Zeit | 26 | Häufig zu Gut und Böse, Macht und Wahrheit. | ja |
+| 5 | Friedrich Nietzsche. Ein Kämpfer gegen seine Zeit | 42 | Häufig zu Gut und Böse, Macht und Wahrheit. | ja |
 | 6 | Goethes Weltanschauung | – | Goethes Weltsicht im Zusammenhang. | ja |
 | 7 | Die Mystik im Aufgange des neuzeitlichen Geisteslebens | – | Innere Erfahrung und Wahrheit. | ja |
 | 8 | Das Christentum als mystische Tatsache | 41 | Häufig zum Tod. | ja |
@@ -125,10 +125,10 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 
 | GA | Titel | Stufe | Nr. | Warum | Da |
 |---|---|---|---|---|---|
-| 143 | Erfahrungen des Übersinnlichen. Die drei Wege der Seele zu Christus ★ | kern | 17, 42 | Täufer: «Ändert eure Seelenverfassung»; Nervosität und Ichheit; Liebe und ihre Bedeutung in der Welt. | nein |
+| 143 | Erfahrungen des Übersinnlichen. Die drei Wege der Seele zu Christus ★ | kern | 17, 26 | Täufer: «Ändert eure Seelenverfassung»; Nervosität und Ichheit; Liebe und ihre Bedeutung in der Welt. | nein |
 | 175 | Bausteine zu einer Erkenntnis des Mysteriums von Golgatha ★ | kern | – | Das «Ändert den Sinn» des Täufers ausgelegt (14.4.1917). | nein |
 | 118 | Das Ereignis der Christus-Erscheinung in der ätherischen Welt ★ | ausbau | – | Die Reiche der Himmel kommen an das Ich heran: das Täuferwort für die Gegenwart. | nein |
-| 130 | Das esoterische Christentum und die geistige Führung der Menschheit | ausbau | 28, 11, 42 | Täuferwort; Glaube, Liebe, Hoffnung; Grundstimmung gegenüber dem Karma. | nein |
+| 130 | Das esoterische Christentum und die geistige Führung der Menschheit | ausbau | 28, 11, 26 | Täuferwort; Glaube, Liebe, Hoffnung; Grundstimmung gegenüber dem Karma. | nein |
 
 #### Denken schulen
 
@@ -146,7 +146,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 
 | GA | Titel | Stufe | Nr. | Warum | Da |
 |---|---|---|---|---|---|
-| 55 | Die Erkenntnis des Übersinnlichen in unserer Zeit und deren Bedeutung für das heutige Leben | kern | 1, 11, 26, 41 | Ursprung des Leides, Ursprung des Bösen, Krankheit und Tod, Erziehung des Kindes. | nein |
+| 55 | Die Erkenntnis des Übersinnlichen in unserer Zeit und deren Bedeutung für das heutige Leben | kern | 1, 11, 42, 41 | Ursprung des Leides, Ursprung des Bösen, Krankheit und Tod, Erziehung des Kindes. | nein |
 | 58 | Metamorphosen des Seelenlebens – Pfade der Seelenerlebnisse, Erster Teil | kern | 7, 10, 40, 43 | Mission des Zornes, Mission der Wahrheit, Charakter, Egoismus. | nein |
 | 59 | Metamorphosen des Seelenlebens – Pfade der Seelenerlebnisse, Zweiter Teil | kern | 15, 19, 17 | Lachen und Weinen, Gewissen, positiver und negativer Mensch. | nein |
 | 116 | Der Christus-Impuls und die Entwickelung des Ich-Bewusstseins | ausbau | 28, 17 | Entstehung des Gewissens; Karma in den Einzelheiten des Lebens. | nein |
@@ -202,7 +202,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 | 340 | Nationalökonomischer Kurs | ausbau | 13, 31, 34 | Geld, Arbeit und Eigentum. | ja |
 | 189 | Die soziale Frage als Bewusstseinsfrage | reserve | 12, 33 | Soziales Denken. | ja |
 | 190 | Vergangenheits- und Zukunftsimpulse im sozialen Geschehen | reserve | 13, 35 | Arbeit und Wirtschaft. | ja |
-| 193 | Der innere Aspekt des sozialen Rätsels | reserve | 12, 26 | Luziferische und ahrimanische Kräfte im Sozialen. | ja |
+| 193 | Der innere Aspekt des sozialen Rätsels | reserve | 12, 42 | Luziferische und ahrimanische Kräfte im Sozialen. | ja |
 
 #### Arbeitervorträge
 
@@ -223,7 +223,7 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 |---|---|---|---|---|---|
 | 173 | Zeitgeschichtliche Betrachtungen. Das Karma der Unwahrhaftigkeit | ausbau | 7 | Hintergründe des Krieges; Unwahrhaftigkeit als Zeitkrankheit. | ja |
 | 203 | Die Verantwortung des Menschen für die Weltentwickelung | ausbau | 9, 25 | Technik als Arbeit im Toten der Natur; Verantwortung. | nein |
-| 202 | Die Brücke zwischen der Weltgeistigkeit und dem Physischen des Menschen | reserve | 9, 42 | Ahrimanisierung der Welt; Freiheit und Liebe. | nein |
+| 202 | Die Brücke zwischen der Weltgeistigkeit und dem Physischen des Menschen | reserve | 9, 26 | Ahrimanisierung der Welt; Freiheit und Liebe. | nein |
 | 275 | Kunst im Lichte der Mysterienweisheit | reserve | 9, 39 | Vortrag «Technik und Kunst». | nein |
 
 #### Sprache, Tier, Zeit
@@ -246,12 +246,12 @@ Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`.
 | Gotthold Ephraim Lessing | Eine Duplik | 2, 38, 43 | Das Streben nach Wahrheit zählt mehr als ihr Besitz. | nein |
 | Gotthold Ephraim Lessing | Nathan der Weise | 38, 43 | Ringparabel, Wahrheit und Streit. | nein |
 | Gotthold Ephraim Lessing | Ernst und Falk. Gespräche für Freimäurer | 6 | Staat, Trennung und Zusammenleben. | nein |
-| Johann Gottlieb Fichte | Die Anweisung zum seligen Leben | 3, 11, 42 | Liebe und erfülltes Leben. | nein |
+| Johann Gottlieb Fichte | Die Anweisung zum seligen Leben | 3, 11, 26 | Liebe und erfülltes Leben. | nein |
 | Johann Gottlieb Fichte | Einige Vorlesungen über die Bestimmung des Gelehrten | 6, 35 | Gesellschaft ohne Herrschaft, Arbeit an sich selbst. Vermutlich unter etwas anderem Titel schon im Repo, prüfen. | ja |
-| Georg Wilhelm Friedrich Hegel | Der Geist des Christentums und sein Schicksal | 17, 26, 42, 27 | Schuld, Strafe, Versöhnung, Liebe. | nein |
+| Georg Wilhelm Friedrich Hegel | Der Geist des Christentums und sein Schicksal | 17, 42, 26, 27 | Schuld, Strafe, Versöhnung, Liebe. | nein |
 | Georg Wilhelm Friedrich Hegel | Phänomenologie des Geistes (Einleitung; Herrschaft und Knechtschaft) | 2, 35, 22 | Furcht vor dem Irrtum, Abhängigkeit. | nein |
 | Georg Wilhelm Friedrich Hegel | Grundlinien der Philosophie des Rechts (Abschnitte zur Strafe) | 27 | Strafe verteidigt, aber nicht als Erziehungsmittel: Stoff für ein Streitgespräch. | nein |
-| Friedrich Wilhelm Joseph Schelling | Philosophische Untersuchungen über das Wesen der menschlichen Freiheit | 28, 17, 26 | Das Böse und die Freiheit. | nein |
+| Friedrich Wilhelm Joseph Schelling | Philosophische Untersuchungen über das Wesen der menschlichen Freiheit | 28, 17, 42 | Das Böse und die Freiheit. | nein |
 | Friedrich Wilhelm Joseph Schelling | Die Weltalter | 32 | Jedes Ding hat seine eigene Zeit. | nein |
 | Novalis | Blüthenstaub | – | Fragmente; kurze, offene Gedanken. | nein |
 | Novalis | Heinrich von Ofterdingen | – | Roman der Suche nach der blauen Blume. | nein |
@@ -291,7 +291,7 @@ Zahlen sind GA-Nummern. **Fett** gesetzte Werke anderer Autoren sind primär.
 | 23 | In einer Beziehung muss sich mindestens einer anpassen. | – | 257 | – |
 | 24 | Es ist gut Gerechtigkeit anzustreben. | – | – | – |
 | 25 | Es ist gut, Verantwortung zu übernehmen. | 4 | 203 | **Fichte: Die Bestimmung des Menschen** |
-| 26 | Man muss gegen das Böse in der Welt vorgehen. | 14 | 5, 55, 193 | Hegel: Der Geist des Christentums und sein Schicksal; Schelling: Philosophische Untersuchungen über das Wesen der menschlichen Freiheit |
+| 26 | Liebe lebt in Geben und Nehmen. | 14, 17 | 130, 143, 202 | Fichte: Die Anweisung zum seligen Leben; Hegel: Der Geist des Christentums und sein Schicksal |
 | 27 | Strafe erzieht Menschen zu einem besseren Verhalten. | – | 295, 297a, 309 | **Lessing: Die Erziehung des Menschengeschlechts**; **Hegel: Wer denkt abstrakt?**; **Rosenberg: Gewaltfreie Kommunikation**; Hegel: Der Geist des Christentums und sein Schicksal; Hegel: Grundlinien der Philosophie des Rechts |
 | 28 | Ich kann anderen zum Opfer fallen. | – | 116, 120, 130, 135, 157a, 235, 236 | **Fichte: Die Bestimmung des Menschen**; Schelling: Philosophische Untersuchungen über das Wesen der menschlichen Freiheit |
 | 29 | Der Mensch ist in seinem Wesen monogam. | – | 68d | – |
@@ -307,7 +307,7 @@ Zahlen sind GA-Nummern. **Fett** gesetzte Werke anderer Autoren sind primär.
 | 39 | Videospiele sind reine Unterhaltung. Sie erfüllen keinen tieferen Zweck. | 26, 36 | 275 | – |
 | 40 | Menschen ohne Ehrgeiz sind faul. | – | 58 | – |
 | 41 | Der Tod ist ein Ende. | 9, 13, 16, 35 | 8, 25, 55, 60, 140, 141, 153, 157a, 159, 168, 181, 182, 218 | **Fichte: Die Bestimmung des Menschen**; **Schelling: Clara** |
-| 42 | Liebe lebt in Geben und Nehmen. | 14, 17 | 130, 143, 202 | Fichte: Die Anweisung zum seligen Leben; Hegel: Der Geist des Christentums und sein Schicksal |
+| 42 | Man muss gegen das Böse in der Welt vorgehen. | 14 | 5, 55, 193 | Hegel: Der Geist des Christentums und sein Schicksal; Schelling: Philosophische Untersuchungen über das Wesen der menschlichen Freiheit |
 | 43 | Wahrheit ist relativ, jeder hat seine eigene. | 4, 18, 34 | 58, 62, 151 | Lessing: Eine Duplik; Lessing: Nathan der Weise |
 | 44 | Der Mensch lebt nur einmal. | 9, 13, 17 | 120, 135, 141, 235, 236, 237, 238, 240 | **Lessing: Die Erziehung des Menschengeschlechts** |
 | 45 | Engel sind keine realen Wesen. | 13 | 15, 102, 110, 136, 182, 205, 224 | **Schelling: Clara** |

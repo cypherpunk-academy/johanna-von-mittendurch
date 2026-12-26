@@ -79,7 +79,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [2, 26, 42]
+    gedankenfehler: [2, 42, 26]
     warum: Irrtum, Liebe und Seelenentwicklung als Drama.
     beleg: [Volltext, Vorwissen]
   - ga: '16'
@@ -103,7 +103,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [33, 42, 44, 20]
+    gedankenfehler: [33, 26, 44, 20]
     warum: Vertrauen ins Denken, Liebefähigkeit, Mitgefühl, wiederholte Erdenleben.
     beleg: [Inhaltsverzeichnis, Volltext]
   - ga: '18'
@@ -271,7 +271,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [26]
+    gedankenfehler: [42]
     warum: Häufig zu Gut und Böse, Macht und Wahrheit.
     beleg: [Volltext]
   - ga: '6'
@@ -787,7 +787,7 @@ korpus:
     nehmen: offen
     themenfeld: Sinnesänderung
     leitmotiv: true
-    gedankenfehler: [17, 42]
+    gedankenfehler: [17, 26]
     warum: 'Täufer: «Ändert eure Seelenverfassung»; Nervosität und Ichheit; Liebe und ihre Bedeutung in der Welt.'
     beleg: [GA-Suche, Vorwissen]
   - ga: '175'
@@ -823,7 +823,7 @@ korpus:
     nehmen: offen
     themenfeld: Sinnesänderung
     leitmotiv: false
-    gedankenfehler: [28, 11, 42]
+    gedankenfehler: [28, 11, 26]
     warum: Täuferwort; Glaube, Liebe, Hoffnung; Grundstimmung gegenüber dem Karma.
     beleg: [GA-Suche]
   - ga: '108'
@@ -919,7 +919,7 @@ korpus:
     nehmen: offen
     themenfeld: Seelenleben
     leitmotiv: false
-    gedankenfehler: [1, 11, 26, 41]
+    gedankenfehler: [1, 11, 42, 41]
     warum: Ursprung des Leides, Ursprung des Bösen, Krankheit und Tod, Erziehung des Kindes.
     beleg: [GA-Suche]
   - ga: '58'
@@ -1411,7 +1411,7 @@ korpus:
     nehmen: offen
     themenfeld: Soziales Leben
     leitmotiv: false
-    gedankenfehler: [12, 26]
+    gedankenfehler: [12, 42]
     warum: Luziferische und ahrimanische Kräfte im Sozialen.
     beleg: [Vorwissen]
   - ga: '347'
@@ -1543,7 +1543,7 @@ korpus:
     nehmen: offen
     themenfeld: Technik, Krieg, Böses
     leitmotiv: false
-    gedankenfehler: [9, 42]
+    gedankenfehler: [9, 26]
     warum: Ahrimanisierung der Welt; Freiheit und Liebe.
     beleg: [GA-Suche]
   - ga: '275'
@@ -1788,7 +1788,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [3, 11, 42]
+    gedankenfehler: [3, 11, 26]
     warum: Liebe und erfülltes Leben.
     beleg: [Vorwissen]
   - werk: Einige Vorlesungen über die Bestimmung des Gelehrten
@@ -1806,7 +1806,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [17, 26, 42, 27]
+    gedankenfehler: [17, 42, 26, 27]
     warum: Schuld, Strafe, Versöhnung, Liebe.
     beleg: [Vorwissen]
   - werk: Phänomenologie des Geistes (Einleitung; Herrschaft und Knechtschaft)
@@ -1833,7 +1833,7 @@ korpus:
     stufe: ausbau
     im_repo: false
     nehmen: offen
-    gedankenfehler: [28, 17, 26]
+    gedankenfehler: [28, 17, 42]
     warum: Das Böse und die Freiheit.
     beleg: [Vorwissen]
   - werk: Die Weltalter
