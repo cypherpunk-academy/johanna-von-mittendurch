@@ -59,6 +59,106 @@ Jeden Tag aufs Neue antworten wir auf das, was uns das Leben entgegenbringt, auf
 
 Wie antwortest du?
 
-***
+## Quellen
 
-Quellen: Goethe, Faust I (Prolog im Himmel; Straße; Trüber Tag. Feld); Rudolf Steiner, GA 10, 147, 155, 157, 158, 178, 186, 266b, 272, 273, 331, 337b, 340, 349. Genauere Quellenangaben auf Nachfrage.
+Die Angaben folgen dem Aufbau des Textes. Unter „Ergänzend" stehen Belege, die im Text nicht vorkommen. Das Dativ-e ist in den Steiner-Zitaten weggelassen, offensichtliche Fehler der Texterkennung sind berichtigt.
+
+### Goethe, Faust I
+
+- **Mephistos Spott über den Menschen, „tierischer als jedes Tier zu sein":** Prolog im Himmel
+- **Gott hat seinesgleichen nie gehasst:** Prolog im Himmel
+- **„Des Menschen Tätigkeit kann allzu leicht erschlaffen …":** Prolog im Himmel
+- **„Hör, du musst mir die Dirne schaffen!":** Straße
+- **„Wer war's, der sie ins Verderben stürzte? Ich oder du?":** Trüber Tag. Feld (Prosa)
+
+### Mephisto: Ahriman mit Zügen Luzifers
+
+- **Mephisto ist eigentlich Ahriman, Goethe wirft beide durcheinander:** GA 272, 19. August 1916, S. 209
+- **Widerspruchsvolle Figur, Züge „bunt durcheinander":** GA 272, 20. August 1916, S. 215
+- **Der Vers „tierischer als jedes Tier" als luziferischer Zug:** GA 272, 20. August 1916, S. 216 - 217
+- **Die niederen Leidenschaften kommen von Luzifer:** GA 272, 19. August 1916, S. 210
+- **Gretchen wird auf dem Umweg über Faust von Ahriman-Mephistopheles verführt:** GA 272, 20. August 1916, S. 229
+- **Goethe fühlte unterbewusst, dass Mephisto eine Zweiheit ist:** GA 273, 12. Juni 1918, S. 260 - 261
+
+Ergänzend:
+
+- **Steiner nimmt die Verse vom Erschlaffen selbst auf, um Ahrimans notwendiges Eingreifen zu erklären:** GA 272, 20. August 1916, S. 227
+- **Der Herr lässt Mephistopheles-Ahriman gelten:** GA 171, 2. Oktober 1916, S. 219
+
+### Wer sind Luzifer und Ahriman?
+
+- **Verweichung und Verhärtung, Phantasie und Verstand, Greise und Kinder:** „In der Welt braucht es die ahrimanischen Kräfte, damit wir nicht fortwährend Kinder bleiben." GA 349, 7. Mai 1923, S. 226
+- **Luziferisches Feuer im Wollen, ahrimanische Kühle des Denkens:** GA 158, 22. November 1914, S. 134 - 135
+- **Kunst und äußere Wissenschaft:** „Würde man Luzifer fliehen, so gäbe es keine Kunst; würde man Ahriman fliehen, gäbe es keine äußere Wissenschaft." GA 157, 10. Juni 1915, S. 257
+- **Nicht einfach böse:** Sie „sind ganz falsch aufgefaßt, wenn man einfach sagt: Das sind schädliche, sind böse Wesenheiten." GA 147, 25. August 1913, S. 32 - 33
+
+Ergänzend:
+
+- **Ahriman liebt die Form, Luzifer das Formlose:** GA 184, 21. September 1918, S. 169 - 170
+
+### Woher kommt dann das Böse?
+
+- **Das Böse als verlorenes Gleichgewicht:** „Das Böse ist dasjenige, was entsteht, wenn der Mensch sich entweder an die Welt verliert oder wenn die Welt den Menschen verliert." GA 155, 30. Mai 1912, S. 109
+- **Die größte Sünde wider den göttlichen Geist:** „Und es ist die größte Sünde wider den göttlichen Geist, diese Kräfte nicht auszubilden, die die Gottheit zum Heil der Menschheitsentwickelung und des Menschheitsfortschrittes in uns gelegt hat." GA 266b, 10. März 1912, S. 344 (esoterische Stunde, als Teilnehmeraufzeichnung überliefert)
+
+Ergänzend:
+
+- **Dieselbe Aussage ein Jahr früher:** GA 266b, 5. März 1911, S. 157 - 158
+- **Wer sich nicht entwickelt, versäumt seine Pflicht und trägt zur Vernichtung der Welt bei:** GA 119, 24. März 1910, S. 118
+- **Das Gleichgewicht herzustellen, ist Aufgabe des Menschen:** GA 170, 26. August 1916, S. 201
+- **Das Böse als gute Kraft am unrechten Ort:** GA 63, 15. Januar 1914, S. 251
+- **Einwand zum Titel, Ahriman ist am Entstehen des Bösen beteiligt:** „Nur dadurch, daß die ahrimanischen Kräfte das, was in eine ganz andere Welt gehört, in unsere Welt hereindrücken, entsteht die Artung des Bösen." GA 189, 2. März 1919, S. 104 - 105
+
+### Fliehen
+
+- **Die Welt geht dem verloren, der sich aus Feigheit verhärtet:** GA 155, 30. Mai 1912, S. 108 - 109
+
+Ergänzend:
+
+- **Rückzug von der Technik als „spirituelle Feigheit":** GA 275, 28. Dezember 1914, S. 25 - 26
+- **Kein Lob für die, die vor der Kultur in die Einsamkeit fliehen:** GA 157, 19. Januar 1915, S. 97 - 98
+
+### Mitgehen oder dagegen kämpfen
+
+- **Sich an die Welt verlieren, dort am Beispiel der Tollkühnheit:** GA 155, 30. Mai 1912, S. 108 - 109
+- **Die Verbindung von Mensch und Maschine nicht bekämpfen:** „Diese Dinge dürfen nicht so behandelt werden, als ob man sie bekämpfen müßte. Das ist eine ganz falsche Anschauung." GA 178, 25. November 1917, S. 218 - 219
+- **Wie man Schlechtes richtig bekämpft:** „… daß die richtigste Bekämpfung des Schlechten und Unvollkommenen das Schaffen des Guten und Vollkommenen ist." GA 10, S. 111 - 112
+
+Ergänzend:
+
+- **Bequemlichkeit macht zum Diener Ahrimans:** GA 140, 26. Januar 1913, S. 168
+- **Gelinderte äußere Schmerzen werden zu Seelenschmerzen, lindern sollen wir trotzdem:** GA 125, 2. Juni 1910, S. 46 - 47
+
+### Geld und Preis
+
+- **Zurückgeben durch Arbeit, Geld als Anweisung auf menschliche Arbeitskraft:** „… nicht durch Geld, sondern wiederum durch Arbeit." GA 186, 30. November 1918, S. 47
+- **Der richtige Preis:** „Ein richtiger Preis ist dann vorhanden, wenn jemand für ein Erzeugnis, das er verfertigt hat, so viel als Gegenwert bekommt, daß er seine Bedürfnisse, die Summe seiner Bedürfnisse, worin natürlich eingeschlossen sind die Bedürfnisse derjenigen, die zu ihm gehören, befriedigen kann so lange, bis er wiederum ein gleiches Produkt verfertigt haben wird." GA 340, 29. Juli 1922, S. 82
+- **Weltweite Buchhaltung:** „Wir haben also als Geldumsatz die Weltbuchhaltung." GA 340, 6. August 1922, S. 203
+- **Leistungen und Bedürfnisse, Geld als „fliegende Buchhaltung":** GA 331, 2. Juli 1919, S. 225
+- **Geld schiebt sich zwischen die Waren und stört die gesunde Preisbildung:** GA 337b, 10. Oktober 1920, S. 208 - 209
+- **Geld als „unreellen Konkurrenten" der Waren, weil es scheinbar nicht verdirbt:** GA 340, 4. August 1922, S. 174 - 175
+
+Ergänzend:
+
+- **Der falsche Preis als Symptom, Vergleich mit dem Thermometer:** GA 340, 28. Juli 1922, S. 80
+- **Kein Zinseszins:** „«Zins auf Zins» wird es nicht geben können." GA 23, S. 133
+- **Einfacher Zins als Vergütung für aufgesparte eigene Arbeit ist berechtigt:** GA 332a, 30. Oktober 1919, S. 207 - 208
+- **Zins ohne eigene Arbeit, Vergleich mit dem gesunkenen Schiff:** GA 330, 18. Juni 1919, S. 290
+- **Kapital geht an Befähigte über, nicht nach dem Blut:** GA 334, 26. April 1920, S. 210 - 211
+- **Kinder, Kranke und Arbeitsunfähige sind im richtigen Preis eingerechnet:** GA 331, 24. Juni 1919, S. 171 - 172
+
+### Was ist dann das Gute?
+
+- **Das Gute als Gleichgewicht, das immer neu gefunden wird:** GA 155, 30. Mai 1912, S. 108 - 109
+
+### Eigene Gedanken des Autors
+
+Für diese Aussagen liegt kein Beleg bei Steiner vor:
+
+- Anpassung und Trotz sind dasselbe.
+- Der Trotz wirkt wie ein Schmerzmittel.
+- Die Anwendung auf KI, Computer und Smartphone.
+- Geld steht auf der Erde für die Fähigkeiten der Menschen.
+- Die Anwendung auf Aktien- und Bitcoin-Gewinne.
+- In der Wirtschaft zeigt sich das Böse am falschen Preis.
+- Verantwortung ist die Art, wie wir dem Leben antworten.
