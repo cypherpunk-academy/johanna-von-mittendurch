@@ -76,11 +76,11 @@ gedankenfehler:
     - nummer: 20
       stichwort: Worte
       gedankenfehler: Worte können verletzen.
+      gedanke: 'Worte sind an sich neutral und können nicht verletzen. Ihre Wirkung entsteht erst durch die Interpretation und emotionale Resonanz im Zuhörenden. Die eigentliche Macht liegt nicht in den Worten selbst, sondern in der Bedeutung, die wir ihnen aus unserem Inneren heraus geben, sowie in der Absicht des Sprechenden. Verletzung ist daher kein direkter Angriff von außen, sondern das Ergebnis unserer eigenen Empfänglichkeit und Bewertung. Diese Erkenntnis befreit uns von der Opferrolle und überträgt die Verantwortung auf beide Seiten: den Sprechenden für seine Klarheit und Achtsamkeit und den Hörenden für seine innere Stärke und Reflexion. Sprache ist ein Werkzeug der Beziehung, dessen wahre Kraft im Dialog und im Willen zum Verstehen liegt.'
 
     - nummer: 21
       stichwort: Männer und Frauen
       gedankenfehler: Männer und Frauen sollen gleich behandelt werden.
-      gedanke: 'Worte sind an sich neutral und können nicht verletzen. Ihre Wirkung entsteht erst durch die Interpretation und emotionale Resonanz im Zuhörenden. Die eigentliche Macht liegt nicht in den Worten selbst, sondern in der Bedeutung, die wir ihnen aus unserem Inneren heraus geben, sowie in der Absicht des Sprechenden. Verletzung ist daher kein direkter Angriff von außen, sondern das Ergebnis unserer eigenen Empfänglichkeit und Bewertung. Diese Erkenntnis befreit uns von der Opferrolle und überträgt die Verantwortung auf beide Seiten: den Sprechenden für seine Klarheit und Achtsamkeit und den Hörenden für seine innere Stärke und Reflexion. Sprache ist ein Werkzeug der Beziehung, dessen wahre Kraft im Dialog und im Willen zum Verstehen liegt.'
     - nummer: 22
       stichwort: Schuldgefühle
       gedankenfehler: Schuldgefühle helfen dabei, Fehler nicht zu wiederholen.
@@ -166,3 +166,7 @@ gedankenfehler:
     - nummer: 48
       stichwort: Mitgefühl vertieft die Beziehung.
       gedankenfehler: Wenn ich mitfühle mit meinem Partner, dann entsteht eine tiefere Bindung. Ich fühle was er fühlt
+    - nummer: 49
+      stichwort: Ehe
+      gedankenfehler: Eine Ehe ist die Verbindung zweier Menschen, die sich lieben.
+      gedanke: 'Die Liebe zwischen zwei Menschen ist etwas Großes, aber sie ist eine Beziehung und noch keine Ehe. Eine Ehe entsteht mit der Empfängnis des ersten Kindes. Von da an ist jemand da, der Schutz braucht, und um ihn herum bildet sich ein Raum, den die Erwachsenen gemeinsam tragen. In diesem Raum ist das Kind zuerst ganz behütet. Dann wird er Schritt für Schritt weiter, bis es als Erwachsener frei hinausgeht. Weitere Kinder können hinzukommen, auch weitere Erwachsene. Geht die Liebe der beiden zu Ende, dann endet ihre Beziehung. Der Schutzraum endet damit nicht, denn das Kind braucht ihn weiter. Viele getrennte Eltern leben das schon: Sie sind kein Paar mehr und stehen trotzdem gemeinsam für ihre Kinder ein. Wer die Ehe für die Liebe der beiden hält, glaubt, dass mit der Liebe auch die Aufgabe vorbei ist. Wer sie als Aufgabe versteht, kann sich als Paar trennen und dem Kind weiter geben, was es braucht. Zerbrochen ist eine Ehe erst, wenn niemand mehr für das Kind einsteht. Ist das letzte Kind erwachsen, hat sie ihre Aufgabe erfüllt.'
