@@ -53,7 +53,7 @@ Als Paar können Mann und Frau auseinandergehen. In dieser Aufgabe bleiben sie v
 
 Eine Vorschrift macht er daraus nicht. Anweisungen für das Leben zu geben, sagt er, ist nicht Sache der Menschenwissenschaft [8]. Auch dieser Text schreibt niemandem etwas vor.
 
-Zu dem Gespräch bei Markus sagt Steiner, dass Christus dort über das Irdische hinausweist. Er redet von der Zusammengehörigkeit von Mann und Frau, wie sie vor der Verführung durch die luziferischen Mächte war [9]. Das ist das Urbild. Auf der Erde wird es für mich dort sichtbar, wo Erwachsene gemeinsam für das Kind handeln.
+Zu dem Gespräch bei Markus sagt Steiner, dass Christus dort über das Irdische hinausweist. Er redet von der Zusammengehörigkeit von Mann und Frau, wie sie ganz am Anfang war, bevor der Mensch dazu verführt wurde, sich selbst in den Mittelpunkt zu stellen [9]. Das ist das Urbild. Auf der Erde wird es für mich dort sichtbar, wo Erwachsene gemeinsam für das Kind handeln.
 
 ## Warum beginnt die Ehe mit dem Kind?
 
