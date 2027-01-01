@@ -1,4 +1,4 @@
-# Johanna von Mittendurch
+# Johanna von Mittental
 
 Johanna schreibt über Gedankenfehler: Irrtümer, die Kultur geworden sind. Ein Großteil der Menschen empfindet sie als normal, deshalb stößt sich niemand an ihnen. Sie wirken groß und langfristig im Leben.
 

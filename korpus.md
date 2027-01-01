@@ -1,4 +1,4 @@
-# Korpus für Johanna von Mittendurch
+# Korpus für Johanna von Mittental
 
 Stand: 19. Dezember 2026. Diese Datei ist die lesbare Fassung von `korpus.yaml`. Noch ist nichts entschieden, alle Werke stehen auf „offen“.
 
