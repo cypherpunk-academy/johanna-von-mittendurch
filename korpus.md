@@ -295,7 +295,7 @@ Zahlen sind GA-Nummern. **Fett** gesetzte Werke anderer Autoren sind primär.
 | 27 | Es ist gut Gerechtigkeit anzustreben. | – | – | – |
 | 29 | Ich kann gut denken, auch wenn ich es nicht trainiere | 4, 10, 17, 18, 20, 36 | 2, 3, 57, 108, 151, 157, 162, 164, 189, 192, 194, 217, 335 | **Hegel: Wer denkt abstrakt?** |
 | 30 | Eine Diskussion zu gewinnen, heißt näher an der Wahrheit zu sein. | – | 108, 192 | Lessing: Eine Duplik; Lessing: Nathan der Weise |
-| 31 | Der Tod ist ein Ende. | 9, 13, 16, 35 | 8, 25, 55, 60, 140, 141, 153, 157a, 159, 168, 181, 182, 218 | **Fichte: Die Bestimmung des Menschen**; **Schelling: Clara** |
+| 31 | Ich töte lieber, als dass ich sterbe. | 9, 13, 16, 35 | 8, 25, 55, 60, 140, 141, 153, 157a, 159, 168, 181, 182, 218 | **Fichte: Die Bestimmung des Menschen**; **Schelling: Clara** |
 | 32 | Liebe lebt in Geben und Nehmen. | 14, 17 | 130, 143, 202 | Fichte: Die Anweisung zum seligen Leben; Hegel: Der Geist des Christentums und sein Schicksal |
 | 33 | Wahrheit ist relativ, jeder hat seine eigene. | 4, 18, 34 | 58, 62, 151 | Lessing: Eine Duplik; Lessing: Nathan der Weise |
 | 34 | Der Mensch lebt nur einmal. | 9, 13, 17 | 120, 135, 141, 235, 236, 237, 238, 240 | **Lessing: Die Erziehung des Menschengeschlechts** |
