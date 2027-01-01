@@ -295,7 +295,7 @@ Zahlen sind GA-Nummern. **Fett** gesetzte Werke anderer Autoren sind primär.
 | 27 | Strafe erzieht Menschen zu einem besseren Verhalten. | – | 295, 297a, 309 | **Lessing: Die Erziehung des Menschengeschlechts**; **Hegel: Wer denkt abstrakt?**; **Rosenberg: Gewaltfreie Kommunikation**; Hegel: Der Geist des Christentums und sein Schicksal; Hegel: Grundlinien der Philosophie des Rechts |
 | 28 | Ich kann anderen zum Opfer fallen. | – | 116, 120, 130, 135, 157a, 235, 236 | **Fichte: Die Bestimmung des Menschen**; Schelling: Philosophische Untersuchungen über das Wesen der menschlichen Freiheit |
 | 29 | Der Mensch ist in seinem Wesen monogam. | – | 68d | – |
-| 30 | Sensualität und Sexualität gehören zusammen | – | – | – |
+| 30 | Eine Ehe ist die Verbindung zweier Menschen, die sich lieben. | – | – | – |
 | 31 | Ich lebe von meinem Geld. | 23, 34 | 186, 340 | – |
 | 32 | Es gibt nur eine Zeit für alle. | 13 | 171, 219 | Schelling: Die Weltalter |
 | 33 | Ich kann gut denken, auch wenn ich es nicht trainiere | 4, 10, 17, 18, 20, 36 | 2, 3, 57, 108, 151, 157, 162, 164, 189, 192, 194, 217, 335 | **Hegel: Wer denkt abstrakt?** |
@@ -317,7 +317,7 @@ Zahlen sind GA-Nummern. **Fett** gesetzte Werke anderer Autoren sind primär.
 
 | Nr. | Thema | Befund |
 |---|---|---|
-| 18, 24, 30, 46 | Enttäuschung, Gerechtigkeit, Sensualität, Trennung | Keine Quelle in der Liste. In den Schriften Steiners bei der Auszählung nichts Tragendes gefunden. |
+| 18, 24, 46 | Enttäuschung, Gerechtigkeit, Trennung | Keine Quelle in der Liste. In den Schriften Steiners bei der Auszählung nichts Tragendes gefunden. |
 | 29 | Monogamie | Nur GA 68d; wenig direkte Stellen. |
 | 3 | Zufriedenheit | Nur Fichte, Die Anweisung zum seligen Leben (aus Vorwissen, prüfen). |
 | 27 | Strafe | In den Schriften Steiners nichts Tragendes; Vorträge, Lessing, Hegel und Rosenberg. |

@@ -1900,8 +1900,8 @@ korpus:
     warum: Technik ist gestaltet und gestaltet uns.
     beleg: [Vorwissen]
   luecken:
-  - gedankenfehler: [18, 24, 30, 46]
-    thema: Enttäuschung, Gerechtigkeit, Sensualität, Trennung
+  - gedankenfehler: [18, 24, 46]
+    thema: Enttäuschung, Gerechtigkeit, Trennung
     befund: Keine Quelle in der Liste. In den Schriften Steiners bei der Auszählung nichts Tragendes gefunden.
   - gedankenfehler: [29]
     thema: Monogamie
