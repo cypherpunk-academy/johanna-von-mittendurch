@@ -306,7 +306,7 @@ Zahlen sind GA-Nummern. **Fett** gesetzte Werke anderer Autoren sind primär.
 | 38 | Eine Diskussion zu gewinnen, heißt näher an der Wahrheit zu sein. | – | 108, 192 | Lessing: Eine Duplik; Lessing: Nathan der Weise |
 | 39 | Videospiele sind reine Unterhaltung. Sie erfüllen keinen tieferen Zweck. | 26, 36 | 275 | – |
 | 40 | Menschen ohne Ehrgeiz sind faul. | – | 58 | – |
-| 41 | Der Tod ist ein Ende. | 9, 13, 16, 35 | 8, 25, 55, 60, 140, 141, 153, 157a, 159, 168, 181, 182, 218 | **Fichte: Die Bestimmung des Menschen**; **Schelling: Clara** |
+| 41 | Ich töte lieber, als dass ich sterbe. | 9, 13, 16, 35 | 8, 25, 55, 60, 140, 141, 153, 157a, 159, 168, 181, 182, 218 | **Fichte: Die Bestimmung des Menschen**; **Schelling: Clara** |
 | 42 | Man muss gegen das Böse in der Welt vorgehen. | 14 | 5, 55, 193 | Hegel: Der Geist des Christentums und sein Schicksal; Schelling: Philosophische Untersuchungen über das Wesen der menschlichen Freiheit |
 | 43 | Wahrheit ist relativ, jeder hat seine eigene. | 4, 18, 34 | 58, 62, 151 | Lessing: Eine Duplik; Lessing: Nathan der Weise |
 | 44 | Der Mensch lebt nur einmal. | 9, 13, 17 | 120, 135, 141, 235, 236, 237, 238, 240 | **Lessing: Die Erziehung des Menschengeschlechts** |
